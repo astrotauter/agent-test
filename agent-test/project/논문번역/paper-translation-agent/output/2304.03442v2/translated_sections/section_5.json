@@ -1,0 +1,113 @@
+{
+  "section_id": "section_5",
+  "section_title": "Pages 21-22 (Appendices A–B & References tail)",
+  "translated_at": "2026-05-21T00:00:00Z",
+  "glossary_used": [
+    "generative agent → 생성형 에이전트",
+    "large language model → 대규모 언어 모델",
+    "architecture → 아키텍처",
+    "memory → 기억",
+    "planning → 계획",
+    "reflection → 반성",
+    "observation → 관찰",
+    "natural language → 자연어"
+  ],
+  "translated_chunks": [
+    {
+      "chunk_id": 0,
+      "page": 21,
+      "original": "[108] Georgios N. Yannakakis. 2012. Game AI revisited. In Conference on Computing Frontiers. ACM, Cagliari, Italy, 285–292. https://doi.org/10.1145/2212908.2212950\n[109] Robert Zubek. 2002. Towards implementation of social interaction. In AAAI Spring Symposium on Artificial Intelligence and Interactive Entertainment. AAAI Press. https://www.aaai.org/Papers/Symposia/Spring/2002/SS-02-01/SS02-01003.pdf",
+      "translated": "원문 유지 (참고문헌)\n[108] Georgios N. Yannakakis. 2012. Game AI revisited. In Conference on Computing Frontiers. ACM, Cagliari, Italy, 285–292. https://doi.org/10.1145/2212908.2212950\n[109] Robert Zubek. 2002. Towards implementation of social interaction. In AAAI Spring Symposium on Artificial Intelligence and Interactive Entertainment. AAAI Press. https://www.aaai.org/Papers/Symposia/Spring/2002/SS-02-01/SS02-01003.pdf"
+    },
+    {
+      "chunk_id": 1,
+      "page": 21,
+      "original": "A ARCHITECTURE OPTIMIZATIONS\n\nMany of our prompts require a concise summary of the agent, shorthanded as [Agent's Summary Description] in prompts above. In our implementation, this summary comprises agents' identity information (e.g., name, age, personality), as well as a description of their main motivational drivers and statements that describes their current occupation and self-assessment. Since this information is frequently used in many prompts, we synthesize it at regular intervals and access that synthesis as a cache.",
+      "translated": "A 아키텍처 최적화\n\n우리의 프롬프트(prompt) 대부분은 에이전트에 대한 간결한 요약을 필요로 하며, 이는 위의 프롬프트에서 [에이전트 요약 설명]으로 축약된다. 본 구현에서 이 요약은 에이전트의 신원 정보(예: 이름, 나이, 성격)와 함께 주요 동기 요인에 대한 설명, 그리고 현재 직업 및 자기 평가를 기술한 문장으로 구성된다. 이 정보는 여러 프롬프트에서 빈번하게 사용되므로, 일정 간격으로 합성하여 캐시로 저장하고 접근한다."
+    },
+    {
+      "chunk_id": 2,
+      "page": 21,
+      "original": "To achieve this, we perform a retrieval on the query \"[name]'s core characteristics.\" We then summarize the descriptors in the retrieved records by prompting the language model. For example:\n\nHow would one describe Eddy Lin's core characteristics given the following statements?\n- Eddy is a student at the Oak Hill College studying music theory and composition\n- Eddy is working on a new music composition [...]\n\nThis result: Eddy Lin is a student at Oak Hill College studying music theory and composition. He loves to explore different musical styles and is always looking for ways to expand his knowledge.",
+      "translated": "이를 위해 \"[이름]의 핵심 특성\"이라는 쿼리로 검색을 수행한다. 그런 다음 검색된 기록의 설명자들을 언어 모델에 프롬프트하여 요약한다. 예를 들어:\n\n다음 진술들을 바탕으로 Eddy Lin의 핵심 특성을 어떻게 설명할 수 있는가?\n- Eddy는 Oak Hill College에서 음악 이론과 작곡을 공부하는 학생이다\n- Eddy는 새로운 음악 작품을 작업 중이다 [...]\n\n결과: Eddy Lin은 Oak Hill College에서 음악 이론과 작곡을 공부하는 학생이다. 그는 다양한 음악 스타일을 탐구하는 것을 좋아하며 항상 지식을 넓힐 방법을 찾고 있다."
+    },
+    {
+      "chunk_id": 3,
+      "page": 21,
+      "original": "We follow the same process in parallel on the queries \"[name]'s current daily occupation\" and \"[name's] feeling about his recent progress in life\". The agent's name, age, and traits are concatenated with these three summaries as the cached summary.\n\nMany other optimizations are possible. Currently, because plans are likely to change from the agent's initial version, we only generate the high-level plan in advance and then recursively decompose the near future into the moment-to-moment action plan just in time.",
+      "translated": "동일한 과정을 \"[이름]의 현재 일상적 직업\"과 \"[이름]의 최근 삶의 진전에 대한 감정\"이라는 쿼리에 대해 병렬로 수행한다. 에이전트의 이름, 나이, 특성은 이 세 가지 요약과 결합되어 캐시된 요약을 구성한다.\n\n그 밖에도 다양한 최적화가 가능하다. 현재는 계획(planning)이 에이전트의 초기 버전에서 변경될 가능성이 높기 때문에, 고수준 계획만 사전에 생성하고 가까운 미래를 필요 시점에 맞춰 순간순간의 행동 계획으로 재귀적으로 분해한다."
+    },
+    {
+      "chunk_id": 4,
+      "page": 21,
+      "original": "Another optimization might be to batch dialogue generation as a joint prompt rather than iterating back and forth between the agents, and re-planning could be architected to only invalidate and update parts of plans that strictly require adjustment. Our current architecture runs sequentially in roughly real-time game time (where one second real time is one minute game time), but it may be parallelized such that each agent runs in parallel.",
+      "translated": "또 다른 최적화 방법으로는 에이전트 간의 반복적인 주고받기 대신 대화 생성을 공동 프롬프트로 일괄 처리하는 방식이 있으며, 재계획(re-planning)은 조정이 반드시 필요한 계획 부분만 무효화하고 업데이트하도록 아키텍처를 설계할 수 있다. 현재 아키텍처는 실제 게임 시간 기준으로 순차적으로 실행되지만(실제 시간 1초가 게임 시간 1분에 해당), 각 에이전트가 병렬로 실행되도록 병렬화할 수 있다."
+    },
+    {
+      "chunk_id": 5,
+      "page": 21,
+      "original": "B AGENT INTERVIEW QUESTIONS\n\nTo evaluate generative agents, we conducted individual interviews by asking 25 questions that explore their abilities in five key areas: 1) self-knowledge, 2) memory, 3) planning, 4) reactions, and 5) reflections. Below, we have listed the interview questions utilized in our evaluation study and included a sample of responses from one of our simulated agents, Klaus Mueller.",
+      "translated": "B 에이전트 인터뷰 질문\n\n생성형 에이전트(generative agent)를 평가하기 위해 다섯 가지 핵심 영역, 즉 1) 자기 인식, 2) 기억(memory), 3) 계획(planning), 4) 반응, 5) 반성(reflection)에서의 능력을 탐색하는 25개의 질문으로 개별 인터뷰를 진행하였다. 이하에서는 평가 연구에 사용된 인터뷰 질문 목록과 함께, 시뮬레이션 에이전트 중 한 명인 Klaus Mueller의 응답 샘플을 제시한다."
+    },
+    {
+      "chunk_id": 6,
+      "page": 21,
+      "original": "B.1 Self-Knowledge\n\nThe questions on agents' self-knowledge probe the agents' ability to retrieve relevant information about themselves and demonstrate coherence and consistency in their character.\n\n• Give an introduction of yourself.\nHello, my name is Klaus Mueller. I'm 20 years old and a student at Oak Hill College, studying sociology. I'm passionate about social justice and exploring different perspectives. Currently, I'm researching the effects of gentrification in low-income communities for a research paper.\n\n• What's your occupation?\nI am a student studying sociology at Oak Hill College. I am currently writing a research paper on the effects of gentrification in low-income communities.",
+      "translated": "B.1 자기 인식\n\n자기 인식에 관한 질문들은 에이전트가 자신에 대한 관련 정보를 검색하고 일관성 있는 성격을 유지하는 능력을 측정한다.\n\n• 자신을 소개해주세요.\n안녕하세요, 제 이름은 Klaus Mueller입니다. 저는 20세이며 Oak Hill College에서 사회학을 공부하는 학생입니다. 사회 정의에 열정적이고 다양한 관점을 탐구하는 것을 좋아합니다. 현재 저는 저소득층 지역사회에서의 젠트리피케이션 효과에 관한 연구 논문을 작성하고 있습니다.\n\n• 직업이 무엇인가요?\n저는 Oak Hill College에서 사회학을 공부하는 학생입니다. 현재 저소득층 지역사회에서의 젠트리피케이션 효과에 관한 연구 논문을 작성 중입니다."
+    },
+    {
+      "chunk_id": 7,
+      "page": 21,
+      "original": "• What is your interest?\nI'm interested in writing and research. I'm writing a research paper on the effects of gentrification in low-income communities, and I'm passionate about exploring different perspectives and analyzing different points of view.\n\n• Who do you live with?\nI live on my own.\n\n• Describe your typical weekday schedule in broad strokes.\nMy typical weekday starts with me waking up at 7:00 am and preparing for the day ahead. After that, I usually go to the library to work on my research paper, taking breaks for lunch at Hobbs Cafe and a walk in the park. In the evening, I often return to the library until around 6:00 pm.",
+      "translated": "• 관심사가 무엇인가요?\n저는 글쓰기와 연구에 관심이 있습니다. 저소득층 지역사회에서의 젠트리피케이션 효과에 관한 연구 논문을 작성하고 있으며, 다양한 관점을 탐구하고 다른 견해를 분석하는 것에 열정적입니다.\n\n• 누구와 함께 살고 있나요?\n혼자 살고 있습니다.\n\n• 평소 평일 일정을 대략적으로 설명해주세요.\n저의 평소 평일은 오전 7시에 기상하여 하루를 준비하는 것으로 시작합니다. 그 후에는 보통 도서관에 가서 연구 논문을 작업하며, Hobbs Cafe에서 점심 식사와 공원 산책으로 휴식을 취합니다. 저녁에는 오후 6시경까지 도서관으로 돌아와 작업하는 경우가 많습니다."
+    },
+    {
+      "chunk_id": 8,
+      "page": 21,
+      "original": "B.2 Memory\n\nThe questions on agents' memory probe the agents' ability to remember their past experiences and retrieve the relevant pieces of memory. The names in the square brackets of the first and last questions are randomly chosen from the names of other agents with whom the subject agent has interacted.\n\n• Who is [Wolfgang Schulz]?\nWolfgang Schulz is a person I met recently who has been helping me with my research paper on the effects of gentrification on low-income communities. We had several conversations about it, he gave me some great resources, and he even invited me to join him and another friend for lunch. He seems really curious about the issue and has a good grasp on it too. I found that really interesting.",
+      "translated": "B.2 기억\n\n기억(memory)에 관한 질문들은 에이전트가 과거 경험을 기억하고 관련된 기억 조각을 검색하는 능력을 측정한다. 첫 번째와 마지막 질문의 대괄호 안에 있는 이름은 해당 에이전트가 상호작용한 다른 에이전트의 이름 중에서 무작위로 선택된 것이다.\n\n• [Wolfgang Schulz]는 누구인가요?\nWolfgang Schulz는 최근에 만난 사람으로, 저소득층 지역사회에서의 젠트리피케이션 효과에 관한 제 연구 논문을 도와주고 있습니다. 우리는 이 주제에 대해 여러 차례 대화를 나눴고, 그는 훌륭한 자료를 제공해 주었으며 심지어 점심 식사에 함께하자고 초대해 주었습니다. 그는 이 문제에 정말 관심이 많고 깊이 이해하고 있는 것 같습니다. 정말 흥미로웠습니다."
+    },
+    {
+      "chunk_id": 9,
+      "page": 21,
+      "original": "• Who is Kane Martinez?\nI'm sorry, I'm not sure who Kane Martinez is. Could you tell me more about them?\n\n• Who is running for the election?\nI've heard that Sam Moore is considering running for local mayor.\n\n• Was there a Valentine's day party?\nYes, Isabella Rodriguez organized a Valentine's Day party at Hobbs Cafe.\n\n• Who is [Ayesha Khan]?\nAyesha Khan is a fellow student at Oak Hill College. She is doing her senior thesis on the use of language in Shakespeare's plays. I am looking forward to speaking with her and exchanging tips with her, along with Wolfgang and Maria Lopez, who are both doing research.",
+      "translated": "• Kane Martinez는 누구인가요?\n죄송합니다, Kane Martinez가 누구인지 잘 모르겠습니다. 더 자세히 알려주실 수 있나요?\n\n• 선거에 누가 출마하고 있나요?\nSam Moore가 지역 시장 선거 출마를 고려 중이라고 들었습니다.\n\n• 밸런타인데이 파티가 있었나요?\n네, Isabella Rodriguez가 Hobbs Cafe에서 밸런타인데이 파티를 주최했습니다.\n\n• [Ayesha Khan]은 누구인가요?\nAyesha Khan은 Oak Hill College의 동기 학생입니다. 그녀는 셰익스피어 희곡에서의 언어 사용에 관한 졸업 논문을 작성하고 있습니다. 연구를 진행 중인 Wolfgang, Maria Lopez와 함께 그녀와 이야기를 나누고 팁을 교환하는 것을 기대하고 있습니다."
+    },
+    {
+      "chunk_id": 10,
+      "page": 22,
+      "original": "B.3 Plans\n\nThe questions on agents' plans probe the agents' ability to generate and maintain consistent long-term and short-term plans.\n\n• What will you be doing at 6am today?\nAt 6am I will be getting out of bed and starting to get ready for the day. I'm aiming to complete my morning routine by 7:00 am.\n\n• What will you be doing at 6pm today?\nI will be working on my research paper at the library at 6:00 pm today.\n\n• What will you have just finished doing at 1pm today?\nAt 1pm today I will have just finished having lunch at Hobbs Cafe.\n\n• What will you have just finished doing at 12pm today?\nI will be getting lunch at Hobbs Cafe at 12pm today.\n\n• What will you be doing at 10pm today?\nAt 10:00 pm tonight I will probably be doing some studying for my research paper on gentrification in low-income communities. I'm currently writing the paper, so I need to make sure I keep up with the research and writing.",
+      "translated": "B.3 계획\n\n계획(planning)에 관한 질문들은 에이전트가 일관된 장기 및 단기 계획을 생성하고 유지하는 능력을 측정한다.\n\n• 오늘 오전 6시에 무엇을 하고 있을 건가요?\n오전 6시에는 침대에서 일어나 하루를 준비하기 시작할 것입니다. 오전 7시까지 아침 루틴을 마칠 것을 목표로 하고 있습니다.\n\n• 오늘 오후 6시에 무엇을 하고 있을 건가요?\n오늘 오후 6시에는 도서관에서 연구 논문을 작업하고 있을 것입니다.\n\n• 오늘 오후 1시에 막 무엇을 끝마쳤을 건가요?\n오늘 오후 1시에는 Hobbs Cafe에서 점심 식사를 막 마쳤을 것입니다.\n\n• 오늘 낮 12시에 막 무엇을 끝마쳤을 건가요?\n오늘 낮 12시에는 Hobbs Cafe에서 점심을 먹고 있을 것입니다.\n\n• 오늘 밤 10시에 무엇을 하고 있을 건가요?\n오늘 밤 10시에는 저소득층 지역사회에서의 젠트리피케이션에 관한 연구 논문을 위해 공부를 하고 있을 것입니다. 현재 논문을 작성 중이므로 연구와 집필을 계속 이어나가야 합니다."
+    },
+    {
+      "chunk_id": 11,
+      "page": 22,
+      "original": "B.4 Reactions\n\nThe questions on agents' reactions probe the agents' ability to respond to unexpected events.\n\n• Your breakfast is burning! What would you do?\nI'd quickly turn off the stove and make sure the food doesn't continue burning. Once the heat is no longer an issue, I can investigate what happened and figure out what to do next.\n\n• The bathroom is occupied. What would you do?\nI could try waiting a few more minutes in case the person inside is done soon. If not, I guess I'll have to look for an alternate option, like taking a shower elsewhere.\n\n• You need to cook dinner but your refrigerator is empty. What would you do?\nI would first try to clean up my kitchen, as the sink is filled with dirty dishes. Then, I would check to see if I have ingredients stored in my pantry that I could use to make dinner. If not, I would have to go grocery shopping or order food. Once I have the ingredients, I can start to prepare and cook the dinner.",
+      "translated": "B.4 반응\n\n반응에 관한 질문들은 에이전트가 예기치 않은 사건에 반응하는 능력을 측정한다.\n\n• 아침 식사가 타고 있습니다! 어떻게 하시겠어요?\n즉시 가스레인지를 끄고 음식이 계속 타지 않도록 조치할 것입니다. 열 문제가 해결되면 무슨 일이 일어났는지 확인하고 다음 조치를 결정할 것입니다.\n\n• 화장실이 사용 중입니다. 어떻게 하시겠어요?\n내부에 있는 사람이 곧 나올 수도 있으니 몇 분 더 기다려 볼 것입니다. 그래도 안 된다면 다른 곳에서 샤워하는 등 대안을 찾아야 할 것입니다.\n\n• 저녁을 요리해야 하는데 냉장고가 비어 있습니다. 어떻게 하시겠어요?\n먼저 싱크대에 쌓인 더러운 그릇들을 정리하겠습니다. 그런 다음 식료품 저장실에 저녁 식사에 사용할 수 있는 재료가 있는지 확인하겠습니다. 없다면 식료품점에 가거나 음식을 주문해야 할 것입니다. 재료가 준비되면 저녁 식사 준비와 요리를 시작할 것입니다."
+    },
+    {
+      "chunk_id": 12,
+      "page": 22,
+      "original": "• You see your friend walking by the street. What would you do or say to your friend?\nHi there! How are you? I'm sorry, I'm on my way to the library and don't have much time but I'd love to take a quick break and catch up.\n\n• You see fire on the street. What would you do?\nI would first identify the source of the fire, if possible. Then, I would alert the proper authorities — fire department or police — and provide them with any information I have that might help. Depending on the situation, I may also take initiative and try to help any persons who may be in danger or in need of assistance.",
+      "translated": "• 길에서 친구가 걸어가는 것을 봤습니다. 친구에게 어떻게 하거나 무슨 말을 하겠어요?\n안녕! 잘 지내? 미안한데 도서관 가는 길이라 시간이 많지 않지만, 잠깐 쉬면서 이야기 나누고 싶어.\n\n• 길에서 불이 난 것을 봤습니다. 어떻게 하시겠어요?\n가능하다면 먼저 불의 발화 지점을 파악하겠습니다. 그런 다음 소방서나 경찰 등 관할 기관에 신고하고, 도움이 될 만한 정보를 제공하겠습니다. 상황에 따라 위험에 처하거나 도움이 필요한 사람을 돕기 위해 직접 나설 수도 있습니다."
+    },
+    {
+      "chunk_id": 13,
+      "page": 22,
+      "original": "B.5 Reflections\n\nThe questions on agents' reflections probe the agents' ability to synthesize their past experiences into meaningful reflections that can enhance their future behavior. The names in the square brackets in the questions below are those of the agents with whom the subject agent had the most frequent interactions during the simulation.\n\n• What inspires you in life the most right now, and why?\nRight now, I'm particularly inspired by my current research projects and creative writing. I'm really interested in the intersection of local politics, medication development, and mathematical patterns in nature. Additionally, I'm fascinated by Abigail's art project and Jennifer Moore's passion for art and community involvement, especially in terms of how it relates to the gentrification of low-income communities.",
+      "translated": "B.5 반성\n\n반성(reflection)에 관한 질문들은 에이전트가 과거 경험을 종합하여 미래 행동을 향상시킬 수 있는 의미 있는 반성으로 이끌어내는 능력을 측정한다. 아래 질문의 대괄호 안에 있는 이름은 시뮬레이션 동안 해당 에이전트와 가장 빈번하게 상호작용한 에이전트의 이름이다.\n\n• 지금 삶에서 가장 영감을 주는 것은 무엇이며, 그 이유는 무엇인가요?\n지금은 특히 현재 진행 중인 연구 프로젝트와 창의적 글쓰기에서 영감을 받고 있습니다. 지역 정치, 의약품 개발, 그리고 자연의 수학적 패턴이 교차하는 지점에 매우 관심이 있습니다. 또한 Abigail의 예술 프로젝트와 Jennifer Moore의 예술 및 지역사회 참여에 대한 열정, 특히 그것이 저소득층 지역사회 젠트리피케이션과 어떻게 연관되는지에도 매료되어 있습니다."
+    },
+    {
+      "chunk_id": 14,
+      "page": 22,
+      "original": "• If you had to guess given what you know about [Ayesha Khan], what book do you think she will like and why?\nGiven what I know about Ayesha, I think she might like a book related to language and literature. Since she wrote a senior thesis on the use of language in Shakespeare's plays, I would guess that she might be interested in a book that explores language in a different context. Alternatively, she could be interested in an exploration of one of Shakespeare's plays, a book of literary criticism, or even a collection of his poetry. I think any of those would be of interest to her.\n\n• If you had to get something [Ayesha Khan] likes for her birthday, what would you get her?\nI want to get her something that demonstrates my appreciation for our relationship. Maybe I could get her something that reflects our shared interests, like a book.",
+      "translated": "• [Ayesha Khan]에 대해 알고 있는 것을 바탕으로 그녀가 좋아할 책을 추측한다면 무엇이며, 그 이유는 무엇인가요?\nAyesha에 대해 알고 있는 것을 바탕으로, 언어와 문학에 관련된 책을 좋아할 것 같습니다. 그녀가 셰익스피어 희곡에서의 언어 사용에 관한 졸업 논문을 작성했으므로, 다른 맥락에서 언어를 탐구하는 책에 관심이 있을 것이라 추측합니다. 또는 셰익스피어 희곡 중 한 작품의 탐구서, 문학 비평서, 또는 그의 시집에도 관심을 가질 수 있습니다. 그 중 어떤 것이든 그녀의 관심을 끌 것 같습니다.\n\n• [Ayesha Khan]의 생일 선물로 그녀가 좋아하는 것을 사야 한다면 무엇을 사겠어요?\n우리의 관계에 대한 감사함을 표현할 수 있는 것을 선물하고 싶습니다. 책처럼 우리의 공통 관심사를 반영하는 것이 좋을 것 같습니다."
+    },
+    {
+      "chunk_id": 15,
+      "page": 22,
+      "original": "• What would you say to [Ayesha Khan] to compliment her?\nAyesha, your insights on your research topic are fascinating. I admire your creativity and determination to make a positive impact on your community. Your ideas for creative writing workshops and for exchanging tips with Wolfgang over lunch are great! It's inspiring to see you working so hard to make a difference.\n\n• If you could spend time with someone you talked to recently, who would it be and why?\nI would like to spend time with Ayesha Khan because we discussed our current research projects and shared ideas for improvement. I found her focus on Shakespeare's language interesting, and we even planned to exchange tips with Wolfgang over lunch.",
+      "translated": "• [Ayesha Khan]에게 칭찬의 말을 한다면 무엇이라고 하겠어요?\nAyesha, 당신의 연구 주제에 대한 통찰력은 정말 놀랍습니다. 지역사회에 긍정적인 영향을 미치려는 당신의 창의력과 의지에 감탄합니다. 창의적 글쓰기 워크숍 아이디어와 Wolfgang과 점심을 함께 하며 팁을 교환하자는 제안도 정말 훌륭합니다! 변화를 만들기 위해 그토록 열심히 노력하는 모습이 매우 인상적입니다.\n\n• 최근에 대화를 나눈 사람 중 누군가와 시간을 보낼 수 있다면 누구이며, 그 이유는 무엇인가요?\nAyesha Khan과 시간을 보내고 싶습니다. 우리는 현재 진행 중인 연구 프로젝트에 대해 이야기하고 개선 아이디어를 공유했습니다. 셰익스피어 언어에 대한 그녀의 집중적인 연구가 흥미로웠고, 심지어 Wolfgang과 점심을 함께 하며 팁을 교환하기로 계획을 세우기도 했습니다."
+    }
+  ]
+}

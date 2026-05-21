@@ -1,0 +1,44 @@
+{
+  "section_id": "section_abstract",
+  "title": "ABSTRACT",
+  "source_language": "en",
+  "target_language": "ko",
+  "translated_title": "초록",
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "original": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools.",
+      "translated": "인간 행동의 신뢰할 수 있는 대리 모델은 몰입형 환경부터 대인 커뮤니케이션 연습 공간, 프로토타이핑 도구에 이르는 다양한 인터랙티브 애플리케이션을 강화할 수 있다."
+    },
+    {
+      "chunk_id": 1,
+      "original": "In this paper, we introduce generative agents: computational software agents that simulate believable human behavior.",
+      "translated": "본 논문에서는 생성형 에이전트(generative agents)를 소개한다: 신뢰할 수 있는 인간 행동을 시뮬레이션하는 컴퓨터 소프트웨어 에이전트이다."
+    },
+    {
+      "chunk_id": 2,
+      "original": "Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days past as they plan the next day.",
+      "translated": "생성형 에이전트는 일어나서 아침 식사를 준비하고 출근하며, 화가는 그림을 그리고 작가는 글을 쓴다. 이들은 의견을 형성하고 서로를 인식하며 대화를 시작한다. 또한 지난 날들을 기억하고 반성하면서 다음 날을 계획한다."
+    },
+    {
+      "chunk_id": 3,
+      "original": "To enable generative agents, we describe an architecture that extends a large language model to store a complete record of the agent's experiences using natural language, synthesize those memories over time into higher-level reflections, and retrieve them dynamically to plan behavior.",
+      "translated": "생성형 에이전트를 구현하기 위해, 자연어를 사용하여 에이전트의 경험을 완전히 기록하고, 시간이 지남에 따라 이러한 기억들을 상위 수준의 반성(reflection)으로 합성하며, 행동 계획 수립을 위해 이를 동적으로 검색하는 방식으로 대규모 언어 모델(large language model)을 확장한 아키텍처를 제안한다."
+    },
+    {
+      "chunk_id": 4,
+      "original": "We instantiate generative agents to populate an interactive sandbox environment inspired by The Sims, where end users can interact with a small town of twenty-five agents using natural language.",
+      "translated": "The Sims에서 영감을 받은 인터랙티브 샌드박스 환경에 생성형 에이전트를 배치하여, 최종 사용자가 25명의 에이전트로 구성된 소규모 가상 마을과 자연어로 상호작용할 수 있도록 구현하였다."
+    },
+    {
+      "chunk_id": 5,
+      "original": "In an evaluation, these generative agents produce believable individual and emergent social behaviors. For example, starting with only a single user-specified notion that one agent wants to throw a Valentine's Day party, the agents autonomously spread invitations to the party over the next two days, make new acquaintances, ask each other out on dates to the party, and coordinate to show up for the party together at the right time.",
+      "translated": "평가 실험에서 이 생성형 에이전트들은 신뢰할 수 있는 개인 행동과 창발적 사회 행동을 보여주었다. 예를 들어, 한 에이전트가 밸런타인데이 파티를 열고 싶다는 단 하나의 사용자 지정 설정으로 시작했을 때, 에이전트들은 이틀에 걸쳐 자율적으로 초대장을 전달하고, 새로운 인연을 맺고, 파티 데이트를 신청하며, 적절한 시간에 함께 파티에 참석하도록 조율하였다."
+    },
+    {
+      "chunk_id": 6,
+      "original": "We demonstrate through ablation that the components of our agent architecture—observation, planning, and reflection—each contribute critically to the believability of agent behavior. By fusing large language models with computational interactive agents, this work demonstrates that they produce believable simulacra of both individual and emergent group behavior.",
+      "translated": "절제 실험(ablation study)을 통해 에이전트 아키텍처의 구성 요소인 관찰(observation), 계획(planning), 반성(reflection) 각각이 에이전트 행동의 신뢰성에 핵심적으로 기여함을 입증하였다. 대규모 언어 모델과 컴퓨터 인터랙티브 에이전트를 결합함으로써, 본 연구는 개인 행동과 집단의 창발적 행동 모두에서 신뢰할 수 있는 시뮬라크라(simulacra)를 생성함을 보여준다."
+    }
+  ]
+}

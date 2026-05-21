@@ -1,0 +1,267 @@
+{
+  "section_id": "section_2",
+  "section_title": "Pages 6-10",
+  "translated_at": "2026-05-21T00:00:00Z",
+  "glossary_used": [
+    {"en": "generative agent", "ko": "생성형 에이전트"},
+    {"en": "large language model", "ko": "대규모 언어 모델"},
+    {"en": "memory", "ko": "기억"},
+    {"en": "reflection", "ko": "반성"},
+    {"en": "observation", "ko": "관찰"},
+    {"en": "planning", "ko": "계획"},
+    {"en": "sandbox environment", "ko": "샌드박스 환경"},
+    {"en": "emergent", "ko": "창발적"},
+    {"en": "architecture", "ko": "아키텍처"},
+    {"en": "natural language", "ko": "자연어"},
+    {"en": "embedding", "ko": "임베딩"},
+    {"en": "higher-level reflection", "ko": "상위 수준의 반성"}
+  ],
+  "translated_chunks": [
+    {
+      "chunk_id": 0,
+      "page": 6,
+      "original": "3.1.2 User Controls. The user communicates with the agent through natural language by specifying a persona that the agent should perceive them as. For example, if the user specifies that they are a news \"reporter\" and asks about the upcoming election by saying, \"Who is running for office?\", the John agent replies: John: My friends Yuriko, Tom and I have been talking about the upcoming election and discussing the candidate Sam Moore. We have all agreed to vote for him because we like his platform.",
+      "translated": "3.1.2 사용자 제어. 사용자는 에이전트가 자신을 어떤 페르소나로 인식해야 하는지를 지정함으로써 자연어(natural language)를 통해 에이전트와 소통한다. 예를 들어, 사용자가 자신이 뉴스 '기자'라고 지정하고 \"누가 선거에 출마하나요?\"라며 다가오는 선거에 대해 묻는다면, John 에이전트는 다음과 같이 답한다. John: 제 친구 Yuriko와 Tom, 그리고 저는 다가오는 선거와 후보자 Sam Moore에 대해 이야기를 나눠왔어요. 우리 모두 그의 공약이 마음에 들어 그에게 투표하기로 합의했습니다."
+    },
+    {
+      "chunk_id": 1,
+      "page": 6,
+      "original": "To directly command one of the agents, the user takes on the persona of the agent's \"inner voice\"—this makes the agent more likely to treat the statement as a directive. For instance, when told \"You are going to run against Sam in the upcoming election\" by a user as John's inner voice, John decides to run in the election and shares his candidacy with his wife and son. Eddy: Good morning dad. Yeah, I slept great.",
+      "translated": "에이전트에게 직접 명령을 내리려면, 사용자는 해당 에이전트의 '내면의 목소리' 페르소나를 취한다. 이렇게 하면 에이전트가 해당 발언을 지시로 받아들일 가능성이 높아진다. 예를 들어, 사용자가 John의 내면의 목소리로서 \"당신은 다가오는 선거에서 Sam에 맞서 출마할 것입니다\"라고 말하면, John은 선거 출마를 결심하고 자신의 출마 사실을 아내와 아들에게 알린다. Eddy: 좋은 아침이에요, 아빠. 네, 잘 잤어요."
+    },
+    {
+      "chunk_id": 2,
+      "page": 6,
+      "original": "3.2 Environmental Interaction. Smallville features the common affordances of a small village, including a cafe, bar, park, school, dorm, houses, and stores. It also defines subareas and objects that make those spaces functional, such as a kitchen in a house and a stove in the kitchen (Figure 2). All spaces serving as agents' primary living quarters feature a bed, desk, closet, shelf, as well as a bathroom and a kitchen.",
+      "translated": "3.2 환경과의 상호작용. Smallville은 카페, 바, 공원, 학교, 기숙사, 주택, 상점 등 소규모 마을의 일반적인 시설을 갖추고 있다. 또한 집 안의 부엌이나 부엌 안의 가스레인지처럼 각 공간을 기능적으로 만드는 하위 구역과 객체들도 정의되어 있다(그림 2). 에이전트의 주거 공간으로 사용되는 모든 장소에는 침대, 책상, 옷장, 선반, 욕실, 주방이 갖춰져 있다."
+    },
+    {
+      "chunk_id": 3,
+      "page": 6,
+      "original": "Agents move around Smallville as one would in a simple video game, entering and leaving buildings, navigating its map, and approaching other agents. Agent movements are directed by the generative agent architecture and the sandbox game engine: when the model dictates that the agent will move to a location, we calculate a walking path to the destination in the Smallville environment, and the agent begins moving. In addition, users can also enter the sandbox world of Smallville as an agent operating within it.",
+      "translated": "에이전트들은 간단한 비디오 게임에서처럼 Smallville을 이동하며, 건물을 드나들고 지도를 탐색하며 다른 에이전트에게 다가간다. 에이전트의 이동은 생성형 에이전트(generative agent) 아키텍처와 샌드박스(sandbox) 게임 엔진에 의해 제어된다. 모델이 에이전트가 특정 위치로 이동해야 한다고 판단하면, Smallville 환경 내에서 목적지까지의 이동 경로를 계산하고 에이전트는 이동을 시작한다. 또한 사용자도 Smallville의 샌드박스 세계에 에이전트로서 참여할 수 있다."
+    },
+    {
+      "chunk_id": 4,
+      "page": 6,
+      "original": "The agent that the user embodies can be an agent already present in the world, such as Isabella and John, or it can be an outside visitor with no prior history in Smallville. The inhabitants of Smallville will treat the user-controlled agent no differently than they treat each other. They recognize its presence, initiate interactions, and remember its behavior before forming opinions about it.",
+      "translated": "사용자가 조종하는 에이전트는 Isabella나 John처럼 이미 세계에 존재하는 에이전트일 수도 있고, Smallville에 사전 이력이 없는 외부 방문자일 수도 있다. Smallville의 주민들은 사용자가 제어하는 에이전트를 서로를 대하는 것과 동일하게 대한다. 주민들은 그 에이전트의 존재를 인식하고, 상호작용을 시작하며, 그 행동을 기억한 뒤 의견을 형성한다."
+    },
+    {
+      "chunk_id": 5,
+      "page": 7,
+      "original": "Users and agents can influence the state of the objects in this world, much like in sandbox games such as The Sims. For example, a bed can be occupied when an agent is sleeping, and a refrigerator can be empty when an agent uses up the ingredients to make breakfast. End users can also reshape an agent's environment in Smallville by rewriting the status of objects surrounding the agent in natural language.",
+      "translated": "사용자와 에이전트는 The Sims 같은 샌드박스 게임처럼 이 세계의 객체 상태에 영향을 미칠 수 있다. 예를 들어, 에이전트가 잠을 자는 동안 침대는 사용 중 상태가 되고, 에이전트가 아침 식사 재료를 모두 사용하면 냉장고는 비어 있는 상태가 된다. 최종 사용자는 자연어(natural language)로 에이전트 주변 객체의 상태를 재작성함으로써 Smallville에서 에이전트의 환경을 직접 변경할 수도 있다."
+    },
+    {
+      "chunk_id": 6,
+      "page": 7,
+      "original": "For instance, when Isabella is making breakfast in the morning, the user can change the status of the kitchen stove from \"turned on\" to \"burning\" by inputting a command to the system that chooses the object and illustrates its new status, like this: \"<Isabella's apartment: kitchen: stove> is burning.\" Isabella will notice this in the next moment and go to turn off the stove and remake her breakfast. Likewise, if the user sets the status of Isabella's shower to \"leaking water\" when she enters the bathroom, she will gather tools from her living room and try to fix the leak.",
+      "translated": "예를 들어, Isabella가 아침 식사를 준비하는 중에 사용자가 객체를 선택하고 새로운 상태를 기술하는 명령어 \"<Isabella의 아파트: 주방: 가스레인지>가 불타고 있습니다\"를 입력하면, 시스템은 주방 가스레인지의 상태를 '켜짐'에서 '불타고 있음'으로 변경한다. Isabella는 다음 순간 이를 인지하고 가스레인지를 끄러 가서 아침 식사를 다시 만든다. 마찬가지로 사용자가 Isabella가 욕실에 들어갈 때 샤워기 상태를 '물 누수'로 설정하면, 그녀는 거실에서 도구를 가져와 누수를 수리하려 한다."
+    },
+    {
+      "chunk_id": 7,
+      "page": 7,
+      "original": "This environment design is not the focus of our work, so we generated this environment manually, not automatically. Future work can continue to expand the richness of the agents' environments.",
+      "translated": "이 환경 설계는 본 연구의 주된 초점이 아니므로, 환경은 자동이 아닌 수동으로 생성하였다. 향후 연구에서는 에이전트 환경의 풍요로움을 계속 확장할 수 있다."
+    },
+    {
+      "chunk_id": 8,
+      "page": 7,
+      "original": "3.3 Example \"Day in the Life\". Starting from the single-paragraph description, generative agents begin planning their days. As time passes in the sandbox world, their behaviors evolve as these agents interact with each other and the world, building memories and relationships, and coordinating joint activities. We demonstrate the behavior of generative agents by tracing the output of our system over the course of one day for the agent John Lin (Figure 3).",
+      "translated": "3.3 '하루 일과' 예시. 단락 하나 분량의 설명에서 출발하여, 생성형 에이전트들은 하루 일정 계획을 시작한다. 샌드박스 세계에서 시간이 흐름에 따라 에이전트들이 서로, 그리고 세계와 상호작용하면서 기억(memory)과 관계를 쌓고 공동 활동을 조율하며 그들의 행동이 진화한다. 에이전트 John Lin의 하루 출력을 추적함으로써 생성형 에이전트의 행동을 시연한다(그림 3)."
+    },
+    {
+      "chunk_id": 9,
+      "page": 7,
+      "original": "In the Lin family, John is the first to wake up at 7 a.m. He brushes his teeth, takes a shower, gets dressed, eats breakfast, and checks the news at the dining table in the living room. At 8 a.m., Eddy follows suit, rushing out of bed to prepare for his classes. He catches up with John just as he is about to head out: John: Good morning Eddy. Did you sleep well? Eddy: Good morning dad. Yeah, I slept great.",
+      "translated": "Lin 가족 중 John이 오전 7시에 가장 먼저 일어난다. 그는 양치질을 하고, 샤워를 하고, 옷을 입고, 아침을 먹고, 거실 식탁에서 뉴스를 확인한다. 오전 8시에는 Eddy가 뒤따라 일어나 수업 준비를 위해 서둘러 침대에서 나온다. Eddy는 John이 막 외출하려는 순간 그를 만난다. John: 좋은 아침이야, Eddy. 잘 잤어? Eddy: 좋은 아침이에요, 아빠. 네, 잘 잤어요."
+    },
+    {
+      "chunk_id": 10,
+      "page": 7,
+      "original": "John: That's good. What are you working on today? Eddy: I'm working on a new music composition for my class. It's due this week, so I'm trying to get it finished. But I'm having so much fun with it! John: That sounds great! Soon after Eddy heads out, Mei wakes up and joins John. Mei asks about her son, and John recalls the conversation they just had: Mei: Did Eddy already leave for school? John: Yes, he just left. He's working on a music composition for his class.",
+      "translated": "John: 잘됐네. 오늘은 무슨 작업을 하니? Eddy: 수업을 위한 새 음악 작품을 작업 중이에요. 이번 주가 마감이라 마무리하려고 하는데, 정말 재미있어요! John: 정말 잘됐구나! Eddy가 나간 직후, Mei가 일어나 John과 합류한다. Mei는 아들에 대해 묻고, John은 방금 나눈 대화를 떠올린다. Mei: Eddy는 이미 학교 갔어요? John: 응, 방금 나갔어. 수업을 위해 음악 작품을 작업하고 있더라고."
+    },
+    {
+      "chunk_id": 11,
+      "page": 7,
+      "original": "Mei: Oh, that's wonderful! Tell me about it. John: I think he's really enjoying it! He said he's having a lot of fun with it. Mei: That's great! I'm so proud of him. As they finish their conversation, Mei and John pack up. Mei goes on to teach and work on her research paper, while John opens his pharmacy counter at the Willow Market and Pharmacy by 9 a.m.",
+      "translated": "Mei: 오, 정말 훌륭하네요! 자세히 말해줘요. John: 정말 즐기고 있는 것 같아! 정말 재미있다고 했어. Mei: 잘됐네요! 정말 자랑스러워요. 대화를 마친 후 Mei와 John은 각자 준비를 한다. Mei는 수업과 연구 논문 작업을 하러 가고, John은 오전 9시까지 Willow Market and Pharmacy의 약국 카운터를 연다."
+    },
+    {
+      "chunk_id": 12,
+      "page": 8,
+      "original": "3.4 Emergent Social Behaviors. By interacting with each other, generative agents in Smallville exchange information, form new relationships, and coordinate joint activities. Extending prior work [80], these social behaviors are emergent rather than pre-programmed.",
+      "translated": "3.4 창발적 사회적 행동. 생성형 에이전트들은 서로 상호작용함으로써 Smallville 안에서 정보를 교환하고 새로운 관계를 형성하며 공동 활동을 조율한다. 선행 연구[80]를 확장하여, 이러한 사회적 행동들은 사전 프로그래밍이 아닌 창발적(emergent)으로 나타난다."
+    },
+    {
+      "chunk_id": 13,
+      "page": 8,
+      "original": "3.4.1 Information Diffusion. As agents notice each other, they may engage in dialogue—as they do so, information can spread from agent to agent. For instance, in a conversation between Sam and Tom at the grocery store, Sam tells Tom about his candidacy in the local election: Sam: Hey Tom, how's it going? Tom: Good, thanks. What's up? Sam: Well, I wanted to talk to you about something. Tom: Really? That's great news! Why are you running?",
+      "translated": "3.4.1 정보 확산. 에이전트들이 서로를 인식하면 대화를 나눌 수 있으며, 이를 통해 정보가 에이전트에서 에이전트로 퍼져나간다. 예를 들어, Sam과 Tom이 식료품점에서 나누는 대화에서 Sam은 지역 선거 출마 사실을 Tom에게 알린다. Sam: 안녕 Tom, 잘 지내? Tom: 응, 잘 지내. 무슨 일이야? Sam: 실은 네게 할 말이 있어서. Tom: 정말? 잘됐다! 왜 출마하려고 해?"
+    },
+    {
+      "chunk_id": 14,
+      "page": 8,
+      "original": "Sam: I'm actually running for mayor in the upcoming local election. Sam: I've been involved in local politics for years now, and I really feel like I can make a difference in our community. Plus, I want to bring new ideas and perspectives to the table. Later that day, after Sam left, Tom and John, who heard the news from another source, discuss Sam's chances of winning the election.",
+      "translated": "Sam: 사실 나 다가오는 지역 선거에서 시장에 출마할 거야. Sam: 나는 수년간 지역 정치에 관여해왔고, 우리 지역 사회에 진정한 변화를 만들 수 있을 것 같아. 또한 새로운 아이디어와 관점을 제시하고 싶어. 그날 늦게, Sam이 자리를 뜬 후 다른 출처에서 소식을 접한 Tom과 John은 Sam의 당선 가능성에 대해 이야기를 나눈다."
+    },
+    {
+      "chunk_id": 15,
+      "page": 8,
+      "original": "John: I heard that Sam Moore is running for mayor in the local election. Do you think he has a good chance of winning? Tom: I do think he has a good chance. He's been working hard in the community and I think he will get a lot of support. What do you think? John: I think it's great that he's running. I'm curious to see how the election will turn out. Gradually, Sam's candidacy becomes the talk of the town, with some supporting him and others remaining undecided.",
+      "translated": "John: Sam Moore가 지역 선거에서 시장에 출마한다고 들었어. 당선될 가능성이 높다고 생각해? Tom: 나는 그가 충분히 당선될 것 같아. 지역 사회를 위해 열심히 일해왔고 많은 지지를 받을 것 같아. 넌 어떻게 생각해? John: 출마한다니 정말 좋은 일이야. 선거 결과가 어떻게 될지 궁금하네. 점차 Sam의 출마 소식은 마을의 화제가 되어, 일부는 지지를 표명하고 다른 이들은 미결정 상태로 남는다."
+    },
+    {
+      "chunk_id": 16,
+      "page": 8,
+      "original": "3.4.2 Relationship Memory. Agents in Smallville form new relationships over time and remember their interactions with other agents. For example, at the start, Sam does not know Latoya Williams. While taking a walk in Johnson Park, Sam runs into Latoya, and they introduce themselves. Latoya mentions that she is working on a photography project: \"I'm here to take some photos for a project I'm working on.\" In a later interaction, Sam's interactions with Latoya indicate a memory of that interaction, as he asks \"Hi, Latoya. How is your project going?\" and she replies \"Hi, Sam. It's going well!\"",
+      "translated": "3.4.2 관계 기억. Smallville의 에이전트들은 시간이 지남에 따라 새로운 관계를 형성하고 다른 에이전트와의 상호작용을 기억한다. 예를 들어, 처음에는 Sam이 Latoya Williams를 알지 못한다. Johnson Park을 산책하던 중 Sam이 Latoya와 우연히 마주쳐 서로를 소개한다. Latoya는 자신이 사진 프로젝트를 진행 중이라고 언급한다. \"여기서 제가 작업 중인 프로젝트를 위한 사진을 찍으러 왔어요.\" 이후 상호작용에서 Sam은 그 만남을 기억하여 \"안녕, Latoya. 프로젝트는 잘 되어 가고 있어?\"라고 묻고, Latoya는 \"안녕, Sam. 잘 되고 있어!\"라고 답한다."
+    },
+    {
+      "chunk_id": 17,
+      "page": 8,
+      "original": "3.4.3 Coordination. Generative agents coordinate with each other. Isabella Rodriguez, at Hobbs Cafe, is initialized with an intent to plan a Valentine's Day party from 5 to 7 p.m. on February 14th. From this seed, the agent proceeds to invite friends and customers when she sees them at Hobbs Cafe or elsewhere. Isabella then spends the afternoon of the 13th decorating the cafe for the occasion. Maria, a frequent customer and close friend of Isabella's, arrives at the cafe. Isabella asks for Maria's help in decorating for the party, and Maria agrees.",
+      "translated": "3.4.3 조율. 생성형 에이전트들은 서로 조율한다. Hobbs Cafe에 있는 Isabella Rodriguez는 2월 14일 오후 5시부터 7시까지 밸런타인데이 파티를 계획하려는 의도를 초기 설정값으로 부여받는다. 이 씨앗에서 출발하여 에이전트는 Hobbs Cafe나 다른 곳에서 친구와 손님을 만날 때마다 파티에 초대한다. Isabella는 13일 오후를 카페 장식으로 보낸다. Isabella의 단골 손님이자 친한 친구인 Maria가 카페에 도착하고, Isabella는 파티 장식에 도움을 요청하며 Maria가 이를 수락한다."
+    },
+    {
+      "chunk_id": 18,
+      "page": 8,
+      "original": "Maria's character description mentions that she has a crush on Klaus. That night, Maria invites Klaus, her secret crush, to join her at Hobbs Cafe at 5pm, and they enjoy the festivities (Figure 4). On Valentine's Day, five agents, including Klaus and Maria, show up at the party, and he gladly accepts. In this scenario, the end user only set Isabella's initial intent to throw a party and Maria's crush on Klaus: the social behaviors of spreading the word, decorating, asking each other out, arriving at the party, and interacting with each other at the party were initiated by the agent architecture.",
+      "translated": "Maria의 캐릭터 설명에는 그녀가 Klaus에게 호감을 갖고 있다는 내용이 포함되어 있다. 그날 밤, Maria는 마음속으로 좋아하는 Klaus를 오후 5시 Hobbs Cafe에 초대하고, 그가 흔쾌히 수락하면서 두 사람은 행사를 함께 즐긴다(그림 4). 밸런타인데이에는 Klaus와 Maria를 포함한 다섯 명의 에이전트가 파티에 참석한다. 이 시나리오에서 최종 사용자는 Isabella에게 파티를 열겠다는 초기 의도와 Maria가 Klaus를 좋아한다는 설정만 부여했다. 소문을 퍼뜨리고, 장식을 하고, 서로를 초대하고, 파티에 참석하고, 파티에서 어울리는 등의 사회적 행동은 모두 에이전트 아키텍처에 의해 시작되었다."
+    },
+    {
+      "chunk_id": 19,
+      "page": 9,
+      "original": "Figure 5: Our generative agent architecture. Agents perceive their environment, and all perceptions are saved in a comprehensive record of the agent's experiences called the memory stream. Based on their perceptions, the architecture retrieves relevant memories and uses those retrieved actions to determine an action. These retrieved memories are also used to form longer-term plans and create higher-level reflections, both of which are entered into the memory stream for future use.",
+      "translated": "그림 5: 생성형 에이전트 아키텍처. 에이전트는 자신의 환경을 인식하며, 모든 인식 내용은 기억 스트림(memory stream)이라 불리는 에이전트 경험의 포괄적 기록에 저장된다. 에이전트의 인식을 바탕으로 아키텍처는 관련 기억(memory)을 검색하고, 검색된 행동들을 사용하여 다음 행동을 결정한다. 검색된 기억들은 장기적인 계획(planning)을 수립하고 상위 수준의 반성(higher-level reflection)을 생성하는 데에도 활용되며, 이 두 가지는 향후 활용을 위해 기억 스트림에 기록된다."
+    },
+    {
+      "chunk_id": 20,
+      "page": 9,
+      "original": "4 GENERATIVE AGENT ARCHITECTURE. Generative agents aim to provide a framework for behavior in an open world: one that can engage in interactions with other agents and react to changes in the environment. Generative agents take their current environment and past experiences as input and generate behavior as output. Underlying this behavior is a novel agent architecture that combines a large language model with mechanisms for synthesizing and retrieving relevant information to condition the language model's output.",
+      "translated": "4 생성형 에이전트 아키텍처. 생성형 에이전트(generative agent)는 개방형 세계에서의 행동 프레임워크를 제공하는 것을 목표로 한다. 즉, 다른 에이전트와 상호작용하고 환경 변화에 반응할 수 있는 프레임워크다. 생성형 에이전트는 현재 환경과 과거 경험을 입력으로 받아 행동을 출력으로 생성한다. 이 행동의 기반에는 대규모 언어 모델(large language model)과 언어 모델의 출력을 조건화하기 위해 관련 정보를 합성하고 검색하는 메커니즘을 결합한 새로운 에이전트 아키텍처가 있다."
+    },
+    {
+      "chunk_id": 21,
+      "page": 9,
+      "original": "Without these mechanisms, large language models can output behavior, but the resulting agents may not react based on the agent's past experiences, may not make important inferences, and may not maintain long-term coherence. Challenges with long-term planning and coherence remain [19] even with today's most performant models such as GPT-4. Because generative agents produce large streams of events and memories that must be retained, a core challenge of our architecture is to ensure that the most relevant pieces of the agent's memory are retrieved and synthesized when needed.",
+      "translated": "이러한 메커니즘 없이는 대규모 언어 모델이 행동을 출력할 수 있지만, 에이전트가 과거 경험에 기반하여 반응하지 못하거나, 중요한 추론을 수행하지 못하거나, 장기적 일관성을 유지하지 못할 수 있다. GPT-4와 같이 오늘날 가장 성능이 뛰어난 모델에서도 장기 계획과 일관성 문제는 여전히 남아 있다[19]. 생성형 에이전트는 보존해야 할 대규모 이벤트 및 기억 스트림을 생성하므로, 우리 아키텍처의 핵심 과제는 필요한 시점에 에이전트 기억에서 가장 관련성 높은 부분을 검색하고 합성하는 것이다."
+    },
+    {
+      "chunk_id": 22,
+      "page": 9,
+      "original": "At the center of our architecture is the memory stream, a database that maintains a comprehensive record of an agent's experience. From the memory stream, records are retrieved as relevant to plan the agent's actions and react appropriately to the environment. Records are recursively synthesized into higher- and higher-level reflections that guide behavior. Everything in the architecture is recorded and reasoned over as a natural language description, allowing the architecture to leverage a large language model.",
+      "translated": "우리 아키텍처의 중심에는 에이전트 경험의 포괄적 기록을 유지하는 데이터베이스인 기억 스트림(memory stream)이 있다. 기억 스트림에서는 에이전트의 행동을 계획하고 환경에 적절히 반응하기 위한 관련 기록들이 검색된다. 기록들은 재귀적으로 합성되어 점점 더 상위 수준의 반성으로 발전하며 행동을 안내한다. 아키텍처 내의 모든 것은 자연어 설명으로 기록되고 추론되어, 아키텍처가 대규모 언어 모델을 활용할 수 있게 한다."
+    },
+    {
+      "chunk_id": 23,
+      "page": 9,
+      "original": "Our current implementation utilizes the gpt-3.5-turbo version of ChatGPT [77]. We expect that the architectural basics of generative agents—memory, planning, and reflection—will likely remain the same as language models improve. Newer language models (e.g., GPT-4) will continue to expand the expressive power and performance of the prompts that underpin generative agents. As of writing, however, GPT-4's API was invitation-only, so our agents use ChatGPT.",
+      "translated": "현재 구현에는 ChatGPT[77]의 gpt-3.5-turbo 버전을 활용한다. 생성형 에이전트의 아키텍처 기본 요소인 기억(memory), 계획(planning), 반성(reflection)은 언어 모델이 발전해도 동일하게 유지될 것으로 예상된다. GPT-4 같은 최신 언어 모델은 생성형 에이전트를 뒷받침하는 프롬프트의 표현력과 성능을 계속해서 향상시킬 것이다. 그러나 작성 시점에 GPT-4의 API는 초대제로만 운영되어, 본 에이전트들에는 ChatGPT를 사용한다."
+    },
+    {
+      "chunk_id": 24,
+      "page": 9,
+      "original": "4.1 Memory and Retrieval. Challenge: Creating generative agents that can simulate human behavior requires reasoning about a set of experiences that is far larger than what should be described in a prompt, as the full memory stream can distract the model and does not even currently fit into the limited context window. Consider the Isabella agent answering the question, \"What are you passionate about these days?\" Summarizing all of Isabella's experiences to fit in the limited context window of the language model produces an uninformative response, where Isabella discusses topics such as collaborations for events and projects and cleanliness and organization in a cafe.",
+      "translated": "4.1 기억과 검색. 과제: 인간 행동을 시뮬레이션할 수 있는 생성형 에이전트를 구축하려면 프롬프트에 기술해야 할 수준을 훨씬 넘어서는 방대한 경험 집합에 대한 추론이 필요하다. 전체 기억 스트림은 모델의 주의를 분산시킬 수 있고, 현재는 제한된 컨텍스트 윈도에 들어가지도 않는다. Isabella 에이전트가 \"요즘 무엇에 열정을 느끼나요?\"라는 질문에 답하는 경우를 생각해보자. Isabella의 모든 경험을 언어 모델의 제한된 컨텍스트 윈도에 맞게 요약하면, Isabella가 행사 및 프로젝트 협력, 카페 청결·정리 같은 주제를 이야기하는 등 유익하지 않은 응답이 생성된다."
+    },
+    {
+      "chunk_id": 25,
+      "page": 9,
+      "original": "Instead of summarizing, the memory stream described below surfaces relevant memories, resulting in a more informative and specific response that mentions Isabella's passion for making people feel welcome and included, planning events and creating an atmosphere that people can enjoy, such as the Valentine's Day party.",
+      "translated": "요약 대신, 아래에서 설명하는 기억 스트림은 관련 기억들을 표면화하여, Isabella가 사람들을 따뜻하게 맞이하고 소속감을 느끼게 하려는 열정, 행사 계획, 밸런타인데이 파티와 같이 사람들이 즐길 수 있는 분위기 조성에 대한 내용을 담은 더욱 유익하고 구체적인 응답을 생성한다."
+    },
+    {
+      "chunk_id": 26,
+      "page": 10,
+      "original": "Approach: The memory stream maintains a comprehensive record of the agent's experience. It is a list of memory objects, where each object contains a natural language description, a creation timestamp, and a most recent access timestamp. The most basic element of the memory stream is an observation, which is an event directly perceived by an agent. Common observations include behaviors performed by the agent themselves or behaviors that agents perceive being performed by other agents or non-agent objects.",
+      "translated": "접근 방식: 기억 스트림은 에이전트 경험의 포괄적 기록을 유지한다. 이는 기억 객체들의 목록으로, 각 객체는 자연어 설명, 생성 타임스탬프, 최근 접근 타임스탬프를 포함한다. 기억 스트림의 가장 기본적인 요소는 관찰(observation)로, 에이전트가 직접 인식한 이벤트다. 일반적인 관찰에는 에이전트 자신이 수행하는 행동이나, 에이전트가 다른 에이전트 또는 비-에이전트 객체가 수행하는 것을 인식한 행동이 포함된다."
+    },
+    {
+      "chunk_id": 27,
+      "page": 10,
+      "original": "For instance, Isabella Rodriguez, who works at a coffee shop, might accrue the following observations over time: (1) Isabella Rodriguez is setting out the pastries, (2) Maria Lopez is studying for a Chemistry test while drinking coffee, (3) Isabella Rodriguez and Maria Lopez are conversing about planning a Valentine's day party at Hobbs Cafe, (4) The refrigerator is empty.",
+      "translated": "예를 들어, 커피숍에서 일하는 Isabella Rodriguez는 시간이 지남에 따라 다음과 같은 관찰들을 축적할 수 있다. (1) Isabella Rodriguez가 페이스트리를 진열하고 있다, (2) Maria Lopez가 커피를 마시며 화학 시험을 공부하고 있다, (3) Isabella Rodriguez와 Maria Lopez가 Hobbs Cafe에서 밸런타인데이 파티 계획에 대해 대화를 나누고 있다, (4) 냉장고가 비어 있다."
+    },
+    {
+      "chunk_id": 28,
+      "page": 10,
+      "original": "Our architecture implements a retrieval function that takes the agent's current situation as input and returns a subset of the memory stream to pass on to the language model. There are many possible implementations of a retrieval function, depending on what is important for the agent to consider when deciding how to act. In our context, we focus on three main components that, together, produce effective results.",
+      "translated": "우리 아키텍처는 에이전트의 현재 상황을 입력으로 받아 언어 모델에 전달할 기억 스트림의 부분 집합을 반환하는 검색 함수를 구현한다. 검색 함수에는 에이전트가 행동 방식을 결정할 때 중요하게 고려해야 할 요소에 따라 다양한 구현 방식이 있다. 우리는 함께 효과적인 결과를 산출하는 세 가지 주요 구성 요소에 집중한다."
+    },
+    {
+      "chunk_id": 29,
+      "page": 10,
+      "original": "Recency assigns a higher score to memory objects that were recently accessed, so that events from a moment ago or this morning are likely to remain in the agent's attentional sphere. In our implementation, we treat recency as an exponential decay function over the number of sandbox game hours since the memory was last retrieved. Our decay factor is 0.995.",
+      "translated": "최신성(Recency)은 최근에 접근한 기억 객체에 높은 점수를 부여하여, 방금 전이나 오늘 아침의 이벤트가 에이전트의 주의 범위에 계속 머물도록 한다. 우리 구현에서는 최신성을 기억이 마지막으로 검색된 이후 경과한 샌드박스 게임 시간(시간 단위)에 대한 지수 감소 함수로 처리한다. 감소 인수(decay factor)는 0.995다."
+    },
+    {
+      "chunk_id": 30,
+      "page": 10,
+      "original": "Importance distinguishes mundane from core memories by assigning a higher score to memory objects that the agent believes to be important. For instance, a mundane event, such as eating breakfast in one's room, would yield a low importance score, whereas a breakup with one's significant other would yield a high score. There are many possible implementations of an importance score; we find that directly asking the language model to output an integer score is effective. The full prompt appears below:",
+      "translated": "중요도(Importance)는 에이전트가 중요하다고 판단하는 기억 객체에 더 높은 점수를 부여함으로써 일상적인 기억과 핵심 기억을 구분한다. 예를 들어, 방에서 아침을 먹는 것과 같은 일상적인 이벤트는 낮은 중요도 점수를 받고, 연인과의 이별 같은 이벤트는 높은 점수를 받는다. 중요도 점수를 구현하는 방법은 다양하나, 언어 모델에 직접 정수 점수를 출력하도록 요청하는 방식이 효과적임을 발견했다. 전체 프롬프트는 아래와 같다."
+    },
+    {
+      "chunk_id": 31,
+      "page": 10,
+      "original": "On the scale of 1 to 10, where 1 is purely mundane (e.g., brushing teeth, making bed) and 10 is extremely poignant (e.g., a breakup, college acceptance), rate the likely poignancy of the following piece of memory. Memory: buying groceries at The Willows Market and Pharmacy. Rating: <fill in>. This prompt returns an integer value of 1 for \"cleaning up the room\" and 8 for \"asking your crush out on a date.\" The importance score is generated at the time the memory object is created.",
+      "translated": "1에서 10의 척도에서, 1은 순수하게 일상적인 것(예: 양치질, 이부자리 정리)이고 10은 매우 감동적인 것(예: 이별, 대학 합격)일 때, 다음 기억의 예상 감동 수준을 평가하시오. 기억: The Willows Market and Pharmacy에서 식료품 구매. 평가: <기입>. 이 프롬프트는 \"방 청소\"에 대해 1을, \"좋아하는 사람에게 고백하기\"에 대해 8을 반환한다. 중요도 점수는 기억 객체가 생성될 때 산출된다."
+    },
+    {
+      "chunk_id": 32,
+      "page": 10,
+      "original": "Relevance assigns a higher score to memory objects that are related to the current situation. What is relevant depends on the query memory. If the query, for example, is that a student is discussing what to study for a chemistry test with a classmate, memory objects about their breakfast should have low relevance, whereas memory objects about the teacher and school work should have high relevance. In our implementation, we use the language model to generate an embedding vector of the text description of each memory. Then, we calculate relevance as the cosine similarity between the memory's embedding vector and the query memory's embedding vector.",
+      "translated": "관련성(Relevance)은 현재 상황과 관련된 기억 객체에 더 높은 점수를 부여한다. 무엇이 관련성이 있는지는 질의 기억에 따라 달라진다. 예를 들어, 질의가 학생이 동급생과 화학 시험 공부 내용을 논의하는 상황이라면, 아침 식사에 관한 기억 객체의 관련성은 낮아야 하고, 교사와 학교 과제에 관한 기억 객체의 관련성은 높아야 한다. 우리 구현에서는 언어 모델을 사용하여 각 기억의 텍스트 설명에 대한 임베딩(embedding) 벡터를 생성한다. 그런 다음 기억의 임베딩 벡터와 질의 기억의 임베딩 벡터 간의 코사인 유사도로 관련성을 계산한다."
+    },
+    {
+      "chunk_id": 33,
+      "page": 10,
+      "original": "To calculate the final retrieval score, we normalize the recency, relevance, and importance scores to the range of [0,1] using min-max scaling. The retrieval function scores all memories as a weighted combination of the three elements: score = α_recency · recency + α_importance · importance + α_relevance · relevance. In our implementation, all α values are set to 1. The top-ranked memories that fit within the language model's context window are included in the prompt.",
+      "translated": "최종 검색 점수를 계산하기 위해 최신성, 관련성, 중요도 점수를 최솟값-최댓값 스케일링(min-max scaling)을 사용하여 [0, 1] 범위로 정규화한다. 검색 함수는 세 요소의 가중 조합으로 모든 기억에 점수를 매긴다. score = α_recency · recency + α_importance · importance + α_relevance · relevance. 우리 구현에서는 모든 α 값을 1로 설정한다. 언어 모델의 컨텍스트 윈도에 맞는 상위 순위 기억들이 프롬프트에 포함된다."
+    },
+    {
+      "chunk_id": 34,
+      "page": 10,
+      "original": "4.2 Reflection. Challenge: Generative agents, when equipped with only raw observational memory, struggle to generalize or make inferences. Consider a scenario in which Klaus Mueller is asked by the user: \"If you had to choose one person of those you know to spend an hour with, who would it be?\" With access to only observational memory, the agent simply chooses the person with whom Klaus has had the most frequent interactions: Wolfgang, his college dorm neighbor. Unfortunately, Wolfgang and Klaus only ever see each other in passing, and do not have deep interactions.",
+      "translated": "4.2 반성. 과제: 생성형 에이전트는 원시 관찰(observational) 기억만 보유할 경우 일반화나 추론에 어려움을 겪는다. 사용자가 Klaus Mueller에게 \"아는 사람 중 한 명과 한 시간을 보내야 한다면 누구를 선택하겠습니까?\"라고 묻는 시나리오를 생각해보자. 관찰 기억에만 접근하면 에이전트는 Klaus가 가장 자주 상호작용한 사람, 즉 대학 기숙사 이웃인 Wolfgang을 단순히 선택한다. 안타깝게도 Wolfgang과 Klaus는 스쳐 지나칠 뿐 깊은 교류를 나누지 않는다."
+    },
+    {
+      "chunk_id": 35,
+      "page": 10,
+      "original": "A more desirable response requires that the agent generalize from memories of Klaus spending hours on a research project to generate a higher-level reflection that Klaus is passionate about research, and likewise recognize Maria putting in effort into her own research (albeit in a different field), enabling a reflection that they share a common interest. With the approach below, when Klaus is asked who to spend time with, Klaus chooses Maria instead of Wolfgang.",
+      "translated": "더 바람직한 응답을 위해서는 에이전트가 Klaus가 연구 프로젝트에 몇 시간을 쏟는다는 기억들로부터 Klaus가 연구에 열정적이라는 상위 수준의 반성(higher-level reflection)을 생성하도록 일반화해야 한다. 또한 Maria가 다른 분야이지만 자신의 연구에 노력을 기울이고 있음을 인식하여 두 사람이 공통된 관심사를 공유한다는 반성을 도출해야 한다. 아래 접근 방식을 적용하면, Klaus에게 누구와 시간을 보낼지 물었을 때 Klaus는 Wolfgang 대신 Maria를 선택한다."
+    },
+    {
+      "chunk_id": 36,
+      "page": 10,
+      "original": "Approach: We introduce a second type of memory, which we call a reflection. Reflections are higher-level, more abstract thoughts generated by the agent. Because they are a type of memory, they are included alongside other observations when retrieval occurs. Reflections are generated periodically; in our implementation, we generate reflections when the sum of the importance scores for the latest events perceived by the agents exceeds a threshold (150 in our implementation). In practice, our agents reflected roughly two or three times a day.",
+      "translated": "접근 방식: 우리는 반성(reflection)이라 부르는 두 번째 유형의 기억을 도입한다. 반성은 에이전트가 생성하는 더 높은 수준의 추상적인 사고다. 반성은 기억의 일종이므로, 검색이 이루어질 때 다른 관찰들과 함께 포함된다. 반성은 주기적으로 생성된다. 우리 구현에서는 에이전트가 인식한 최신 이벤트들의 중요도 점수 합이 임계값(우리 구현에서는 150)을 초과할 때 반성을 생성한다. 실제로 에이전트들은 하루에 약 두세 번 반성한다."
+    },
+    {
+      "chunk_id": 37,
+      "page": 10,
+      "original": "The first step in reflection is for the agent to determine what to reflect on, by identifying questions that can be asked given the agent's recent experiences. We query the large language model with the 100 most recent records in the agent's memory stream (e.g., \"Klaus Mueller is reading a book on gentrification\", \"Klaus Mueller is conversing with a librarian about his research project\", \"desk at the library is currently unoccupied\") and prompt the language model, \"Given only the information above, what are 3 most salient high-level questions we can answer about the subjects in the statements?\"",
+      "translated": "반성의 첫 번째 단계는 에이전트가 최근 경험을 바탕으로 제기할 수 있는 질문들을 파악하여 무엇을 반성할지 결정하는 것이다. 에이전트의 기억 스트림에서 가장 최근 100개의 기록(예: \"Klaus Mueller가 젠트리피케이션에 관한 책을 읽고 있다\", \"Klaus Mueller가 자신의 연구 프로젝트에 대해 사서와 대화하고 있다\", \"도서관 책상은 현재 비어 있다\")을 대규모 언어 모델에 질의하고, \"위 정보만을 바탕으로, 이 진술들의 주제에 관해 답할 수 있는 가장 두드러진 상위 수준의 질문 3가지는 무엇인가?\"라고 프롬프트한다."
+    },
+    {
+      "chunk_id": 38,
+      "page": 10,
+      "original": "The model's response generates candidate questions: for example, \"What topic is Klaus Mueller passionate about?\" and \"What is the relationship between Klaus Mueller and Maria Lopez?\" We use these generated questions as queries for retrieval, and gather relevant memories (including other reflections) for each question. Then we prompt the language model to extract insights and cite the particular records that served as evidence for the insights. The full prompt is as follows: \"Statements about Klaus Mueller [...] What 5 high-level insights can you infer from the above statements? (example format: insight (because of 1, 5, 3))\"",
+      "translated": "모델의 응답은 후보 질문들을 생성한다. 예를 들어, \"Klaus Mueller는 어떤 주제에 열정적인가?\"와 \"Klaus Mueller와 Maria Lopez의 관계는 어떠한가?\" 같은 질문이다. 우리는 생성된 질문들을 검색의 질의로 사용하고, 각 질문에 대한 관련 기억(다른 반성 포함)을 수집한다. 그런 다음 언어 모델에 통찰을 추출하고 그 통찰의 근거가 된 특정 기록들을 인용하도록 프롬프트한다. 전체 프롬프트는 다음과 같다. \"Klaus Mueller에 관한 진술들 [...] 위 진술들에서 추론할 수 있는 상위 수준의 통찰 5가지는 무엇인가? (예시 형식: 통찰 (1, 5, 3 때문에))\""
+    },
+    {
+      "chunk_id": 39,
+      "page": 10,
+      "original": "This process generates statements such as \"Klaus Mueller is dedicated to his research on gentrification (because of 1, 2, 8, 15).\" We parse and store the statement as a reflection in the memory stream, including pointers to the memory objects that were cited. Reflection explicitly allows the agents to reflect not only on their observations but also on other reflections: for example, the second statement about Klaus Mueller above is a reflection that Klaus previously had, not an observation from his environment. As a result, agents generate trees of reflections: the leaf nodes of the tree represent the base observations, and the non-leaf nodes represent thoughts that become more abstract and higher-level the higher up the tree they are.",
+      "translated": "이 과정은 \"Klaus Mueller는 젠트리피케이션 연구에 헌신적이다 (1, 2, 8, 15 때문에)\"와 같은 진술을 생성한다. 우리는 이 진술을 인용된 기억 객체들에 대한 포인터와 함께 반성으로서 기억 스트림에 파싱하여 저장한다. 반성은 에이전트가 자신의 관찰뿐만 아니라 다른 반성에 대해서도 반성할 수 있도록 명시적으로 허용한다. 예를 들어, 위의 Klaus Mueller에 대한 두 번째 진술은 그의 환경에서 관찰된 것이 아닌 Klaus가 이전에 가졌던 반성이다. 결과적으로 에이전트들은 반성의 트리를 생성하는데, 트리의 잎 노드는 기본 관찰들을 나타내고, 비-잎 노드는 트리에서 올라갈수록 더욱 추상적이고 고차원적인 사고를 나타낸다."
+    },
+    {
+      "chunk_id": 40,
+      "page": 10,
+      "original": "4.3 Planning and Reacting. Challenge: While a large language model can generate plausible behavior in response to situational information [46, 80], agents need to plan over a longer time horizon to ensure that their sequence of actions is coherent and believable. If we prompt a language model with Klaus's background, describe the time, and ask what action he ought to take at the given moment, Klaus would eat lunch at 12 pm, but then again at 12:30 pm and 1 pm, despite having already eaten.",
+      "translated": "4.3 계획과 반응. 과제: 대규모 언어 모델이 상황 정보에 반응하여 그럴듯한 행동을 생성할 수 있지만[46, 80], 에이전트는 행동 시퀀스가 일관성 있고 신뢰할 수 있도록 더 긴 시간 지평에 걸쳐 계획을 세워야 한다. 언어 모델에 Klaus의 배경을 프롬프트로 제시하고 시간을 설명한 뒤 그 순간 취해야 할 행동을 묻는다면, Klaus는 오후 12시에 점심을 먹겠지만 이미 먹었음에도 오후 12시 30분과 1시에 다시 점심을 먹으려 할 것이다."
+    }
+  ]
+}
