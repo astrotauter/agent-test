@@ -1,0 +1,20 @@
+{
+  "source": "section_abstract",
+  "terms": [
+    {"en": "generative agent", "ko": "생성형 에이전트", "confidence": 0.99},
+    {"en": "large language model", "ko": "대규모 언어 모델", "confidence": 0.99},
+    {"en": "believable", "ko": "신뢰할 수 있는", "confidence": 0.95},
+    {"en": "simulacra", "ko": "시뮬라크라", "confidence": 0.97},
+    {"en": "reflection", "ko": "반성", "confidence": 0.93},
+    {"en": "observation", "ko": "관찰", "confidence": 0.95},
+    {"en": "planning", "ko": "계획", "confidence": 0.95},
+    {"en": "memory", "ko": "기억", "confidence": 0.95},
+    {"en": "emergent", "ko": "창발적", "confidence": 0.92},
+    {"en": "sandbox environment", "ko": "샌드박스 환경", "confidence": 0.95},
+    {"en": "ablation", "ko": "절제 실험", "confidence": 0.93},
+    {"en": "architecture", "ko": "아키텍처", "confidence": 0.98},
+    {"en": "interactive agent", "ko": "인터랙티브 에이전트", "confidence": 0.96},
+    {"en": "natural language", "ko": "자연어", "confidence": 0.99},
+    {"en": "higher-level reflection", "ko": "상위 수준의 반성", "confidence": 0.90}
+  ]
+}

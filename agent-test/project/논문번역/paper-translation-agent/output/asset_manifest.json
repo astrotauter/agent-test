@@ -1,0 +1,336 @@
+{
+  "source_pdf": "input/2304.03442v2.pdf",
+  "total_assets": 22,
+  "assets": [
+    {
+      "id": "p1_img1",
+      "type": "figure",
+      "source_page": 1,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 293.56,
+        "x1": 558.2015,
+        "y1": 560.61535
+      },
+      "file_path": "assets/figure_001_p1.png",
+      "filename": "figure_001_p1.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p1_caption1",
+      "type": "figure",
+      "source_page": 1,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 351.1708384,
+        "x1": 558.2022940159999,
+        "y1": 520.1372384
+      },
+      "file_path": "assets/figure_002_p1.png",
+      "filename": "figure_002_p1.png",
+      "caption": "Figure1:Generativeagentsarebelievablesimulacraofhumanbehaviorforinteractiveapplications.Inthiswork,wedemonstrate",
+      "status": "ok"
+    },
+    {
+      "id": "p5_img1",
+      "type": "figure",
+      "source_page": 5,
+      "bbox": {
+        "x0": 58.843,
+        "y0": 500.237,
+        "x1": 553.15324,
+        "y1": 708.31556
+      },
+      "file_path": "assets/figure_003_p5.png",
+      "filename": "figure_003_p5.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p5_img2",
+      "type": "figure",
+      "source_page": 5,
+      "bbox": {
+        "x0": 540.186,
+        "y0": 285.198,
+        "x1": 548.6907600000001,
+        "y1": 291.30141599999996
+      },
+      "file_path": "assets/figure_004_p5.png",
+      "filename": "figure_004_p5.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p5_img3",
+      "type": "figure",
+      "source_page": 5,
+      "bbox": {
+        "x0": 548.69,
+        "y0": 285.198,
+        "x1": 557.1947600000001,
+        "y1": 293.70275999999996
+      },
+      "file_path": "assets/figure_005_p5.png",
+      "filename": "figure_005_p5.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p5_img4",
+      "type": "figure",
+      "source_page": 5,
+      "bbox": {
+        "x0": 539.117,
+        "y0": 274.239,
+        "x1": 547.6214239999999,
+        "y1": 280.88613599999996
+      },
+      "file_path": "assets/figure_006_p5.png",
+      "filename": "figure_006_p5.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p5_img5",
+      "type": "figure",
+      "source_page": 5,
+      "bbox": {
+        "x0": 549.116,
+        "y0": 274.239,
+        "x1": 557.62076,
+        "y1": 280.042248
+      },
+      "file_path": "assets/figure_007_p5.png",
+      "filename": "figure_007_p5.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p5_caption1",
+      "type": "figure",
+      "source_page": 5,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 144.49383840000002,
+        "x1": 558.2017112000003,
+        "y1": 313.46023840000004
+      },
+      "file_path": "assets/figure_008_p5.png",
+      "filename": "figure_008_p5.png",
+      "caption": "Figure2:TheSmallvillesandboxworld,withareaslabeled.Therootnodedescribestheentireworld,childrendescribeareas",
+      "status": "ok"
+    },
+    {
+      "id": "p7_img1",
+      "type": "figure",
+      "source_page": 7,
+      "bbox": {
+        "x0": 66.409,
+        "y0": 490.612,
+        "x1": 545.5888,
+        "y1": 708.31344
+      },
+      "file_path": "assets/figure_009_p7.png",
+      "filename": "figure_009_p7.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p7_img2",
+      "type": "figure",
+      "source_page": 7,
+      "bbox": {
+        "x0": 83.829,
+        "y0": 306.234,
+        "x1": 264.01018,
+        "y1": 430.8391
+      },
+      "file_path": "assets/figure_010_p7.png",
+      "filename": "figure_010_p7.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p7_caption1",
+      "type": "figure",
+      "source_page": 7,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 154.1198384,
+        "x1": 559.2918909440002,
+        "y1": 323.0862384
+      },
+      "file_path": "assets/figure_011_p7.png",
+      "filename": "figure_011_p7.png",
+      "caption": "Figure3:Amorninginthelifeofagenerativeagent,JohnLin.Johnwakesuparound6amandcompleteshismorningroutine,",
+      "status": "ok"
+    },
+    {
+      "id": "p7_caption2",
+      "type": "figure",
+      "source_page": 7,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 338.4978384,
+        "x1": 294.047128832,
+        "y1": 507.4642384
+      },
+      "file_path": "assets/figure_012_p7.png",
+      "filename": "figure_012_p7.png",
+      "caption": "Figure4:Atthebeginningofthesimulation,oneagentis",
+      "status": "ok"
+    },
+    {
+      "id": "p8_img1",
+      "type": "figure",
+      "source_page": 8,
+      "bbox": {
+        "x0": 84.061,
+        "y0": 547.334,
+        "x1": 527.93804,
+        "y1": 708.3140699999999
+      },
+      "file_path": "assets/figure_013_p8.png",
+      "filename": "figure_013_p8.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p8_caption1",
+      "type": "figure",
+      "source_page": 8,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 97.39683839999998,
+        "x1": 558.2022940160002,
+        "y1": 266.3632384
+      },
+      "file_path": "assets/figure_014_p8.png",
+      "filename": "figure_014_p8.png",
+      "caption": "Figure5:Ourgenerativeagentarchitecture.Agentsperceivetheirenvironment,andallperceptionsaresavedinacomprehensive",
+      "status": "ok"
+    },
+    {
+      "id": "p9_img1",
+      "type": "figure",
+      "source_page": 9,
+      "bbox": {
+        "x0": 89.106,
+        "y0": 477.449,
+        "x1": 522.87612,
+        "y1": 708.31376
+      },
+      "file_path": "assets/figure_015_p9.png",
+      "filename": "figure_015_p9.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p9_caption1",
+      "type": "figure",
+      "source_page": 9,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 167.2828384,
+        "x1": 558.2056026176002,
+        "y1": 336.2492384
+      },
+      "file_path": "assets/figure_016_p9.png",
+      "filename": "figure_016_p9.png",
+      "caption": "Figure6:Thememorystreamcomprisesalargenumberofobservationsthatarerelevantandirrelevanttotheagent’scurrent",
+      "status": "ok"
+    },
+    {
+      "id": "p10_img1",
+      "type": "figure",
+      "source_page": 10,
+      "bbox": {
+        "x0": 73.975,
+        "y0": 471.458,
+        "x1": 538.0033999999999,
+        "y1": 708.31176
+      },
+      "file_path": "assets/figure_017_p10.png",
+      "filename": "figure_017_p10.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p10_caption1",
+      "type": "figure",
+      "source_page": 10,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 173.2728384,
+        "x1": 558.4571191040002,
+        "y1": 342.23923840000003
+      },
+      "file_path": "assets/figure_018_p10.png",
+      "filename": "figure_018_p10.png",
+      "caption": "Figure7:AreflectiontreeforKlausMueller.Theagent’sobservationsoftheworld,representedintheleafnodes,arerecursively",
+      "status": "ok"
+    },
+    {
+      "id": "p14_img1",
+      "type": "figure",
+      "source_page": 14,
+      "bbox": {
+        "x0": 321.559,
+        "y0": 549.857,
+        "x1": 554.6036086,
+        "y1": 708.314726
+      },
+      "file_path": "assets/figure_019_p14.png",
+      "filename": "figure_019_p14.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p14_caption1",
+      "type": "figure",
+      "source_page": 14,
+      "bbox": {
+        "x0": 317.955,
+        "y0": 94.87483839999993,
+        "x1": 558.204128832,
+        "y1": 263.84123839999995
+      },
+      "file_path": "assets/figure_020_p14.png",
+      "filename": "figure_020_p14.png",
+      "caption": "Figure8:Thefullgenerativeagentarchitectureproduces",
+      "status": "ok"
+    },
+    {
+      "id": "p16_img1",
+      "type": "figure",
+      "source_page": 16,
+      "bbox": {
+        "x0": 73.975,
+        "y0": 422.594,
+        "x1": 538.02823,
+        "y1": 708.31861
+      },
+      "file_path": "assets/figure_021_p16.png",
+      "filename": "figure_021_p16.png",
+      "caption": "",
+      "status": "ok"
+    },
+    {
+      "id": "p16_caption1",
+      "type": "figure",
+      "source_page": 16,
+      "bbox": {
+        "x0": 53.798,
+        "y0": 222.13783840000002,
+        "x1": 558.2056115840004,
+        "y1": 391.10423840000004
+      },
+      "file_path": "assets/figure_022_p16.png",
+      "filename": "figure_022_p16.png",
+      "caption": "Figure9:ThediffusionpathforIsabellaRodriguez’sValentine’sDaypartyinvitationinvolvedatotalof12agents,asidefrom",
+      "status": "ok"
+    }
+  ]
+}

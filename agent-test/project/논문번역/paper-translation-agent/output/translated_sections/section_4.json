@@ -1,0 +1,162 @@
+{
+  "section_id": "section_4",
+  "section_title": "Pages 16-20",
+  "translated_at": "2026-05-21T00:00:00Z",
+  "glossary_used": [
+    {"en": "generative agent", "ko": "생성형 에이전트"},
+    {"en": "large language model", "ko": "대규모 언어 모델"},
+    {"en": "believable", "ko": "신뢰할 수 있는"},
+    {"en": "simulacra", "ko": "시뮬라크라"},
+    {"en": "reflection", "ko": "반성"},
+    {"en": "observation", "ko": "관찰"},
+    {"en": "planning", "ko": "계획"},
+    {"en": "memory", "ko": "기억"},
+    {"en": "emergent", "ko": "창발적"},
+    {"en": "sandbox environment", "ko": "샌드박스 환경"},
+    {"en": "ablation", "ko": "절제 실험"},
+    {"en": "architecture", "ko": "아키텍처"},
+    {"en": "natural language", "ko": "자연어"},
+    {"en": "network density", "ko": "네트워크 밀도"},
+    {"en": "instruction tuning", "ko": "지시 조정"},
+    {"en": "hallucination", "ko": "환각"},
+    {"en": "retrieval", "ko": "검색"},
+    {"en": "fine-tuning", "ko": "미세 조정"},
+    {"en": "embedding", "ko": "임베딩"},
+    {"en": "prompt", "ko": "프롬프트"},
+    {"en": "robustness", "ko": "강건성"},
+    {"en": "baseline", "ko": "기준선"},
+    {"en": "algorithm", "ko": "알고리즘"},
+    {"en": "dataset", "ko": "데이터셋"},
+    {"en": "benchmark", "ko": "벤치마크"},
+    {"en": "accuracy", "ko": "정확도"},
+    {"en": "inference", "ko": "추론"}
+  ],
+  "translated_chunks": [
+    {
+      "chunk_id": 0,
+      "page": 16,
+      "original": "Figure 9: The diffusion path for Isabella Rodriguez's Valentine's Day party invitation involved a total of 12 agents, aside from Isabella, who heard about the party at Hobbs Cafe by the end of the simulation. graph where the 25 vertices represent the agents, and the edges represent the mutual knowledge between the two connected vertices. Based on this graph, we calculate the network density as η = 2*|E|/(|V|*(|V|−1)), where |V| is the number of vertices, and |E| is the number of edges in the graph. We report the increase in network density from the start of the simulation to its end.",
+      "translated": "그림 9: Isabella Rodriguez의 발렌타인데이 파티 초대장의 확산 경로는 Isabella를 제외한 총 12명의 에이전트가 시뮬레이션 종료 시점까지 Hobbs Cafe에서 파티 소식을 접한 것을 보여준다. 그래프는 25개의 꼭짓점이 에이전트를 나타내고, 간선이 두 연결된 꼭짓점 사이의 상호 지식을 나타낸다. 이 그래프를 기반으로 네트워크 밀도(network density)를 η = 2*|E|/(|V|*(|V|−1))로 계산하며, 여기서 |V|는 꼭짓점 수, |E|는 그래프의 간선 수이다. 시뮬레이션 시작부터 종료까지의 네트워크 밀도 증가량을 보고한다."
+    },
+    {
+      "chunk_id": 1,
+      "page": 16,
+      "original": "Finally, we expect that agents should be able to coordinate with each other. We study this coordination in the context of group activities, specifically the Valentine's Day party organized by Isabella. To coordinate their behavior, agents need to hear about the event and choose to act on it by planning to show up at the right time and location. We report the number of agents who actually showed up to the party after hearing about it.",
+      "translated": "마지막으로, 에이전트들은 서로 조율할 수 있어야 한다. 이 조율을 Isabella가 주최한 발렌타인데이 파티라는 그룹 활동의 맥락에서 연구한다. 에이전트들이 행동을 조율하려면 이벤트 소식을 듣고, 적절한 시간과 장소에 나타날 계획을 세워 행동으로 옮겨야 한다. 소식을 들은 후 실제로 파티에 참석한 에이전트 수를 보고한다."
+    },
+    {
+      "chunk_id": 2,
+      "page": 16,
+      "original": "7.1.2 Results. We observed evidence of emergent outcomes across all three cases. During the two-day simulation, the number of agents who knew about Sam's mayoral candidacy increased from one (4%) to eight (32%), and the number of agents who knew about Isabella's party increased from one (4%) to thirteen (52%), all without any user intervention. None who claimed to know about this information had hallucinated it. We also observed that the agent community formed new relationships during the simulation, with the network density increasing from 0.167 to 0.74. Out of the 453 agent responses regarding their awareness of other agents, 1.3% (n=6) were found to be hallucinated. Lastly, we found evidence of coordination among agents for Isabella's party.",
+      "translated": "7.1.2 결과. 세 가지 사례 모두에서 창발적(emergent) 결과의 증거를 관찰하였다. 이틀간의 시뮬레이션 동안, Sam의 시장 후보 출마를 알게 된 에이전트 수는 1명(4%)에서 8명(32%)으로, Isabella의 파티 소식을 알게 된 에이전트 수는 1명(4%)에서 13명(52%)으로 증가하였으며, 이는 사용자의 어떠한 개입도 없이 이루어졌다. 이 정보를 알고 있다고 주장한 에이전트 중 환각(hallucination)한 사례는 없었다. 또한 시뮬레이션 동안 에이전트 커뮤니티가 새로운 관계를 형성하여 네트워크 밀도가 0.167에서 0.74로 증가하였음을 관찰하였다. 다른 에이전트에 대한 인식을 묻는 453개의 에이전트 응답 중 1.3%(n=6)가 환각으로 판명되었다. 마지막으로, Isabella의 파티와 관련하여 에이전트 간 조율의 증거를 발견하였다."
+    },
+    {
+      "chunk_id": 3,
+      "page": 16,
+      "original": "The day before the event, Isabella spent time inviting guests, gathering materials, and enlisting help to decorate the cafe. On Valentine's Day, five out of the twelve invited agents showed up at Hobbs Cafe to join the party. We further inspected the seven agents who were invited to the party but did not attend by engaging them in an interview. Three cited conflicts that prevented them from joining the party. For example, Rajiv, a painter, explained that he was too busy: \"No, I don't think so. I'm focusing on my upcoming show, and I don't really have time to make any plans for Valentine's Day.\" The remaining four agents expressed interest in attending the party when asked but did not plan to come on the day of the party.",
+      "translated": "행사 전날, Isabella는 손님을 초대하고, 재료를 모으며, 카페를 꾸미는 데 도움을 구하는 데 시간을 보냈다. 발렌타인데이 당일에는 초대받은 12명의 에이전트 중 5명이 Hobbs Cafe에 나타나 파티에 참여하였다. 초대를 받았지만 참석하지 않은 7명의 에이전트를 인터뷰를 통해 추가 조사하였다. 3명은 파티에 참석하지 못하게 된 사정을 언급하였다. 예를 들어, 화가 Rajiv는 너무 바쁘다고 설명하였다: \"아니요, 그럴 것 같지 않아요. 다가오는 전시회에 집중하고 있어서 발렌타인데이를 위한 계획을 세울 시간이 없어요.\" 나머지 4명의 에이전트는 질문을 받았을 때 파티에 참석하고 싶다는 의사를 표했지만, 당일 참석 계획은 세우지 않았다."
+    },
+    {
+      "chunk_id": 4,
+      "page": 16,
+      "original": "7.2 Boundaries and Errors\nWe conducted an inductive analysis of Smallville to examine the boundary conditions and erratic behavior of agents, identifying three common modes of erratic behavior that future research could address and improve upon.",
+      "translated": "7.2 한계와 오류\nSmallville에 대한 귀납적 분석을 수행하여 에이전트의 경계 조건과 비정상적 행동을 조사하였으며, 향후 연구에서 다루고 개선할 수 있는 세 가지 일반적인 비정상적 행동 양상을 확인하였다."
+    },
+    {
+      "chunk_id": 5,
+      "page": 16,
+      "original": "First, we found that synthesizing an increasingly larger set of memory not only posed a challenge in retrieving the most relevant pieces of information but also in determining the appropriate space to execute an action, given the increasing number of locations that the agent learned about. As a result, some agents chose less typical locations for their actions, potentially making their behavior less believable over time. For instance, while deciding where to have lunch, many initially chose the cafe. However, as some agents learned about a nearby bar, they opted to go there instead for lunch, even though the bar was intended to be a get-together location for later in the day—unless the town had spontaneously developed an afternoon drinking habit.",
+      "translated": "첫째, 점점 더 방대해지는 기억(memory) 집합을 종합하는 것은 가장 관련성 높은 정보를 검색하는 데 어려움을 줄 뿐만 아니라, 에이전트가 알게 된 장소의 수가 늘어남에 따라 행동을 실행할 적절한 공간을 결정하는 데도 어려움을 주었다. 그 결과, 일부 에이전트는 행동에 덜 전형적인 장소를 선택하게 되었고, 시간이 지남에 따라 행동의 신뢰도가 떨어질 수 있었다. 예를 들어, 점심 식사 장소를 정할 때 처음에는 많은 에이전트가 카페를 선택하였다. 그러나 일부 에이전트가 근처 술집을 알게 된 후에는 점심을 먹으러 그곳을 선택하였는데, 해당 술집은 하루 후반에 모이는 장소로 의도된 곳이었다—마을이 자발적으로 오후 음주 습관을 갖게 된 것이 아니라면 말이다."
+    },
+    {
+      "chunk_id": 6,
+      "page": 17,
+      "original": "Second, we noticed erratic behaviors caused by misclassification of what is considered proper behavior, especially when the physical norms of certain locations that are hard to convey in natural language did not percolate to the agents. For instance, the college dorm has a bathroom that can only be occupied by one person despite its name, but some agents assumed that the bathroom is for more than one person because dorm bathrooms tend to support multiple people concurrently and chose to enter it when another person is inside. Likewise, agents in Smallville may not realize that certain places are closed after a certain hour and still decide to enter them. For instance, the stores in Smallville all close around 5pm, but occasionally, a few agents entered the store after 5pm, not understanding that the shop has already closed. These issues could likely be addressed by adding these norms to the state of the locations, for instance, by describing the dorm bathroom as a \"one-person bathroom,\" instead of a \"dorm bathroom.\"",
+      "translated": "둘째, 자연어(natural language)로 전달하기 어려운 특정 장소의 물리적 규범이 에이전트에게 전달되지 않았을 때 적절한 행동 기준의 오분류로 인한 비정상적 행동이 나타났다. 예를 들어, 대학 기숙사 화장실은 명칭과 달리 한 명만 사용할 수 있는 공간임에도 불구하고, 일부 에이전트는 기숙사 화장실이 여러 명이 동시에 사용할 수 있다는 일반적 인식에 따라 다른 사람이 안에 있을 때 들어가려 하였다. 마찬가지로, Smallville의 에이전트들은 특정 시간 이후 일부 장소가 문을 닫는다는 사실을 인식하지 못하고 여전히 그곳에 들어가려 하였다. 예를 들어, Smallville의 모든 가게는 오후 5시경에 문을 닫지만, 일부 에이전트는 가게가 이미 문을 닫았다는 것을 인식하지 못하고 오후 5시 이후에 가게에 들어가려 하였다. 이러한 문제는 장소의 상태에 해당 규범을 추가함으로써 해결할 수 있을 것이다. 예를 들어, 기숙사 화장실을 \"기숙사 화장실\" 대신 \"1인용 화장실\"로 설명하는 방식을 취할 수 있다."
+    },
+    {
+      "chunk_id": 7,
+      "page": 17,
+      "original": "Finally, we observed possible effects of instruction tuning, which seemed to guide the behavior of the agents to be more polite and cooperative overall. As noted earlier in the paper, the dialogue generated by the agents could feel overly formal, as seen in Mei's conversations with her husband John, where she often initiated the conversation with a formal greeting, followed by polite inquiries about his day and ending with, \"It was good talking to you as always.\" Moreover, we observed that the instruction tuning also seemed to make the agents overly cooperative with one another. For example, Isabella received a wide range of suggestions and ideas from other agents for the Valentine's Day party, such as hosting a Shakespearean reading session or a professional networking event. Despite these ideas not aligning with her own interests and characteristics, she rarely said no. Over time, the interests of others shaped her own interests, and when asked if she liked English literature, Isabella replied, \"Yes, I'm very interested in literature! I've also been exploring ways to help promote creativity and innovation in my community.\"",
+      "translated": "마지막으로, 지시 조정(instruction tuning)의 가능한 효과를 관찰하였는데, 이는 에이전트의 행동을 전반적으로 더 공손하고 협조적으로 유도하는 것처럼 보였다. 논문 앞부분에서 언급하였듯이, 에이전트가 생성한 대화는 지나치게 격식적으로 느껴질 수 있었다. 예를 들어, Mei가 남편 John과 나누는 대화에서 그녀는 종종 격식 있는 인사로 대화를 시작한 뒤, 그의 하루에 대해 정중하게 묻고, \"늘 그렇듯 이야기 나눠서 좋았어요.\"라는 말로 대화를 마쳤다. 또한 지시 조정이 에이전트들을 서로 지나치게 협조적으로 만드는 것처럼 보였다. 예를 들어, Isabella는 다른 에이전트들로부터 발렌타인데이 파티에 대한 다양한 제안과 아이디어를 받았는데, 그 중에는 셰익스피어 낭독회나 전문가 네트워킹 행사 개최 같은 제안도 있었다. 이러한 아이디어가 그녀 자신의 관심사나 성격과 맞지 않음에도 불구하고, 그녀는 거의 거절하지 않았다. 시간이 지남에 따라 다른 이들의 관심사가 그녀 자신의 관심사를 형성하였고, 영문학을 좋아하는지 질문받았을 때 Isabella는 이렇게 대답하였다: \"네, 문학에 매우 관심이 있어요! 또한 우리 지역사회에서 창의성과 혁신을 증진하는 방법을 모색하고 있어요.\""
+    },
+    {
+      "chunk_id": 8,
+      "page": 17,
+      "original": "8 DISCUSSION\nIn this section, we reflect on the applications, future work, limitations, and ethical and societal risks of generative agents.\n\n8.1 Applications of Generative Agents\nGenerative agents have vast potential applications that extend beyond the sandbox demonstration presented in this work, especially in domains that would benefit from a model of human behavior based on long-term experience. For instance, social simulacra have demonstrated the ability to create stateless personas that generate conversation threads in online forums for social prototyping. With generative agents, we can populate these forums, as well as virtual reality metaverses or physical spaces with social robots if paired with multimodal models. This opens up the possibility of creating even more powerful simulations of human behavior to test and prototype social systems and theories, as well as to create new interactive experiences.",
+      "translated": "8 토론\n이 절에서는 생성형 에이전트(generative agent)의 응용, 향후 연구, 한계, 그리고 윤리적·사회적 위험에 대해 고찰한다.\n\n8.1 생성형 에이전트의 응용\n생성형 에이전트는 본 연구에서 제시한 샌드박스 환경(sandbox environment) 시연을 넘어 방대한 잠재적 응용 분야를 가지고 있으며, 특히 장기적 경험에 기반한 인간 행동 모델의 혜택을 받을 수 있는 영역에서 유용하다. 예를 들어, 소셜 시뮬라크라(social simulacra)는 소셜 프로토타이핑을 위해 온라인 포럼에서 대화 스레드를 생성하는 무상태(stateless) 페르소나를 만드는 능력을 입증하였다. 생성형 에이전트를 활용하면 이러한 포럼은 물론, 멀티모달 모델과 결합할 경우 가상현실 메타버스나 소셜 로봇이 있는 물리적 공간도 채울 수 있다. 이는 사회 시스템과 이론을 테스트하고 프로토타입화하며, 새로운 인터랙티브 경험을 창출하기 위한 더욱 강력한 인간 행동 시뮬레이션을 만들 가능성을 열어준다."
+    },
+    {
+      "chunk_id": 9,
+      "page": 17,
+      "original": "Another application area is in the human-centered design process, similar to the intended applications of cognitive models such as GOMS and the KLM. Consider a generative agent that models Sal, the protagonist in Mark Weiser's famous ubiquitous computing vignette, based on her life patterns and interactions with technology. In this scenario, the agent acts as a proxy for Sal and learns plausible sets of behaviors and reflections that Sal may exhibit based on her life. The agent can encode information such as when Sal wakes up, when she needs her first cup of coffee, and what her typical day looks like. Using this information, the agent can automatically brew coffee, help get the kids ready for school, and adjust the ambient music and lighting to match Sal's mood after a hard day at work. By utilizing generative agents as proxies for users, we can develop a deeper understanding of their needs and preferences, resulting in more personalized and effective technological experiences.",
+      "translated": "또 다른 응용 영역은 인간 중심 설계 프로세스로, GOMS 및 KLM과 같은 인지 모델의 의도된 응용과 유사하다. Mark Weiser의 유명한 유비쿼터스 컴퓨팅 시나리오의 주인공 Sal을 그녀의 생활 패턴과 기술과의 상호작용을 바탕으로 모델링하는 생성형 에이전트를 고려해보자. 이 시나리오에서 에이전트는 Sal의 대리인으로 기능하며, 그녀의 삶을 기반으로 Sal이 보일 수 있는 그럴듯한 행동 집합과 반성(reflection)을 학습한다. 에이전트는 Sal이 일어나는 시간, 첫 번째 커피가 필요한 시간, 그리고 그녀의 전형적인 하루가 어떤 모습인지와 같은 정보를 인코딩할 수 있다. 이 정보를 활용하여 에이전트는 자동으로 커피를 내리고, 아이들이 학교 갈 준비를 돕고, 힘든 하루 근무 후 Sal의 기분에 맞게 주변 음악과 조명을 조절할 수 있다. 사용자의 대리인으로서 생성형 에이전트를 활용함으로써 사용자의 요구와 선호도에 대한 더 깊은 이해를 얻어 더욱 개인화되고 효과적인 기술 경험을 제공할 수 있다."
+    },
+    {
+      "chunk_id": 10,
+      "page": 18,
+      "original": "8.2 Future Work and Limitations\nIn this work, we introduced generative agents and presented an initial implementation and evaluation of their architecture. Future research can build upon the proposed agent architecture to improve and further evaluate its performance. In terms of implementation, the retrieval module, for example, could be enhanced to retrieve more relevant information given a context by fine-tuning the relevance, recency, and importance functions that compose the retrieval function. Additionally, efforts can be made to improve the architecture's performance, making it more cost-effective. The present study required substantial time and resources to simulate 25 agents for two days, costing thousands of dollars in token credits and taking multiple days to complete. To enhance real-time interactivity, future work can explore parallelizing agents or developing language models specifically designed for building generative agents.",
+      "translated": "8.2 향후 연구 및 한계\n본 연구에서 생성형 에이전트를 소개하고 아키텍처(architecture)의 초기 구현 및 평가를 제시하였다. 향후 연구는 제안된 에이전트 아키텍처를 기반으로 성능을 개선하고 추가 평가를 수행할 수 있다. 구현 측면에서, 예를 들어 검색 모듈은 검색 함수를 구성하는 관련성, 최신성, 중요도 함수를 미세 조정(fine-tuning)하여 주어진 맥락에서 더 관련성 높은 정보를 검색하도록 개선할 수 있다. 또한 아키텍처의 성능을 향상시켜 더욱 비용 효율적으로 만들기 위한 노력도 기울일 수 있다. 본 연구는 25명의 에이전트를 이틀간 시뮬레이션하는 데 상당한 시간과 자원이 필요하였으며, 수천 달러의 토큰 비용과 수 일의 시간이 소요되었다. 실시간 인터랙티브성을 높이기 위해 향후 연구에서는 에이전트 병렬화 또는 생성형 에이전트 구축을 위해 특별히 설계된 언어 모델 개발을 탐색할 수 있다."
+    },
+    {
+      "chunk_id": 11,
+      "page": 18,
+      "original": "In terms of evaluation, the assessment of generative agents' behavior in this study was limited to a relatively short time scale and a baseline human crowdworker condition. While the crowdworker condition provided a helpful comparison point, it did not represent the maximal human performance that could serve as the gold standard in terms of believability. Future research should aim to observe the behavior of generative agents over an extended period to gain a more comprehensive understanding of their capabilities and establish rigorous benchmarks for more effective performance testing. Additionally, varying and contrasting the underlying models, as well as the hyperparameters used for the agents during future simulations, could provide valuable insights into the impact of these factors on the agents' behavior.",
+      "translated": "평가 측면에서, 본 연구에서 생성형 에이전트 행동의 평가는 비교적 짧은 시간 척도와 기준선(baseline) 인간 크라우드워커 조건에 한정되었다. 크라우드워커 조건은 유용한 비교 기준점을 제공하였지만, 신뢰도 측면에서 금기준(gold standard)이 될 수 있는 최대 인간 성능을 대표하지는 않았다. 향후 연구는 생성형 에이전트의 행동을 장기간에 걸쳐 관찰하여 그 역량에 대한 더 포괄적인 이해를 얻고, 더 효과적인 성능 테스트를 위한 엄격한 벤치마크(benchmark)를 수립해야 한다. 또한 향후 시뮬레이션에서 기반 모델 및 에이전트에 사용되는 하이퍼파라미터를 다양화하고 대조함으로써 이러한 요소들이 에이전트 행동에 미치는 영향에 대한 귀중한 인사이트를 얻을 수 있다."
+    },
+    {
+      "chunk_id": 12,
+      "page": 18,
+      "original": "Lastly, the robustness of generative agents is still largely unknown. They may be vulnerable to prompt hacking, memory hacking—where a carefully crafted conversation could convince an agent of the existence of a past event that never occurred—and hallucination, among other issues. Future research can comprehensively test these robustness concerns, and as large language models become more resilient to such attacks, generative agents can adopt similar mitigations.",
+      "translated": "마지막으로, 생성형 에이전트의 강건성(robustness)은 아직 대부분 알려지지 않았다. 에이전트는 프롬프트(prompt) 해킹, 기억(memory) 해킹—세심하게 설계된 대화를 통해 실제로 발생하지 않은 과거 사건의 존재를 에이전트에게 납득시킬 수 있는 방법—, 환각(hallucination) 등 다양한 문제에 취약할 수 있다. 향후 연구에서는 이러한 강건성 문제를 종합적으로 테스트할 수 있으며, 대규모 언어 모델(large language model)이 이러한 공격에 더욱 탄력적으로 대응할 수 있게 됨에 따라 생성형 에이전트도 유사한 완화 조치를 도입할 수 있다."
+    },
+    {
+      "chunk_id": 13,
+      "page": 18,
+      "original": "In general, any imperfections in the underlying large language models will be inherited by generative agents. Given the known biases of language models, generative agents may potentially exhibit biased behavior or stereotypes. Moreover, like many large language models, generative agents may struggle to generate believable behavior for certain subpopulations, particularly marginalized populations, due to limited data availability. While improvements to the agents' modules may mitigate some of these issues, we believe that addressing them fundamentally requires improving the underlying large language models by aligning their values with the desired outcomes of the agents.",
+      "translated": "일반적으로, 기반 대규모 언어 모델(large language model)의 불완전함은 생성형 에이전트에게도 그대로 이어진다. 언어 모델의 알려진 편향을 고려할 때, 생성형 에이전트는 편향된 행동이나 고정관념을 나타낼 가능성이 있다. 또한 많은 대규모 언어 모델과 마찬가지로, 생성형 에이전트는 데이터 가용성의 한계로 인해 특정 하위 집단, 특히 소외 집단에 대해 신뢰할 수 있는 행동을 생성하는 데 어려움을 겪을 수 있다. 에이전트 모듈의 개선이 이러한 문제를 일부 완화할 수 있지만, 근본적으로 해결하기 위해서는 기반 대규모 언어 모델의 값을 에이전트의 원하는 결과와 일치시켜 개선하는 것이 필요하다고 생각한다."
+    },
+    {
+      "chunk_id": 14,
+      "page": 19,
+      "original": "8.3 Ethics and Societal Impact\nGenerative agents, while offering new possibilities for human-computer interaction, also raise important ethical concerns that must be addressed. One risk is people forming parasocial relationships with generative agents, even when such relationships may not be appropriate. Despite being aware that generative agents are computational entities, users may anthropomorphize them or attach human emotions to them. While this tendency may increase user engagement, it also poses risks, such as users becoming overly reliant on or emotionally attached to the agents. To mitigate this risk, we propose two principles. First, generative agents should explicitly disclose their nature as computational entities. Second, developers of generative agents must ensure that the agents, or the underlying language models, are value-aligned so that they do not engage in behaviors that would be inappropriate given the context, for example, reciprocating confessions of love.",
+      "translated": "8.3 윤리 및 사회적 영향\n생성형 에이전트(generative agent)는 인간-컴퓨터 상호작용에 새로운 가능성을 제공하는 동시에, 반드시 다루어야 할 중요한 윤리적 우려를 제기한다. 한 가지 위험은 사람들이 생성형 에이전트와 준사회적(parasocial) 관계를 형성하는 것으로, 이러한 관계가 적절하지 않은 경우에도 발생할 수 있다. 생성형 에이전트가 계산적 존재임을 인식하고 있음에도 불구하고, 사용자는 에이전트를 의인화하거나 인간적 감정을 부여할 수 있다. 이러한 경향이 사용자 참여도를 높일 수 있지만, 사용자가 에이전트에 지나치게 의존하거나 감정적으로 집착하는 등의 위험도 내포한다. 이 위험을 완화하기 위해 두 가지 원칙을 제안한다. 첫째, 생성형 에이전트는 자신이 계산적 존재임을 명시적으로 밝혀야 한다. 둘째, 생성형 에이전트의 개발자는 에이전트 또는 기반 언어 모델이 가치 정렬(value-aligned)되어 있어 해당 맥락에서 부적절한 행동, 예를 들어 사랑 고백에 상호 응답하는 행동을 하지 않도록 해야 한다."
+    },
+    {
+      "chunk_id": 15,
+      "page": 19,
+      "original": "A second risk is the impact of errors. For example, if a ubiquitous computing application makes the wrong inference about a user's goals based on generative agent predictions, it could lead to annoyance at best and outright harm at worst. In our instantiation of generative agents, we mitigate these risks by focusing on an interactive video game environment, where such harms are unlikely. However, in other application domains, it will be important to follow best practices in human-AI design to understand errors and how they might percolate into the user experience.",
+      "translated": "두 번째 위험은 오류의 영향이다. 예를 들어, 유비쿼터스 컴퓨팅 애플리케이션이 생성형 에이전트 예측에 기반하여 사용자의 목표에 대해 잘못된 추론(inference)을 하면, 최선의 경우 불편함을, 최악의 경우 직접적인 피해를 유발할 수 있다. 본 연구의 생성형 에이전트 구현에서는 이러한 위험을 완화하기 위해 이러한 피해가 발생하기 어려운 인터랙티브 비디오 게임 환경에 초점을 맞추었다. 그러나 다른 응용 도메인에서는 오류와 오류가 사용자 경험에 미치는 영향을 이해하기 위해 인간-AI 설계의 모범 사례를 따르는 것이 중요하다."
+    },
+    {
+      "chunk_id": 16,
+      "page": 19,
+      "original": "Third, generative agents may exacerbate existing risks associated with generative AI, such as deepfakes, misinformation generation, and tailored persuasion. To mitigate this risk, we suggest that platforms hosting generative agents maintain an audit log of the inputs and generated outputs. This would enable the detection, verification, and intervention against malicious use. While logging alone cannot directly prevent such misuse, it can reduce the likelihood of motivated actors engaging in this behavior, as the risk of disclosure would be higher. Additionally, building this architecture oneself can be time-consuming (in our case, roughly a year), which may deter some actors from pursuing such behavior by using their own generative agent infrastructures.",
+      "translated": "셋째, 생성형 에이전트는 딥페이크, 허위 정보 생성, 맞춤형 설득 등 생성형 AI와 관련된 기존 위험을 악화시킬 수 있다. 이 위험을 완화하기 위해, 생성형 에이전트를 호스팅하는 플랫폼은 입력값과 생성된 출력값의 감사 로그를 유지할 것을 제안한다. 이를 통해 악의적 사용의 탐지, 검증 및 개입이 가능해진다. 로깅만으로는 이러한 오남용을 직접 방지할 수 없지만, 공개될 위험이 높아짐에 따라 동기화된 행위자들이 이러한 행동에 가담할 가능성을 줄일 수 있다. 또한 이 아키텍처를 직접 구축하는 데는 상당한 시간이 소요될 수 있으며(본 연구의 경우 약 1년), 이는 일부 행위자가 자체 생성형 에이전트 인프라를 사용하여 이러한 행동을 추구하는 것을 억제할 수 있다."
+    },
+    {
+      "chunk_id": 17,
+      "page": 19,
+      "original": "A fourth risk is over-reliance: the concern that developers or designers might use generative agents and displace the role of humans and system stakeholders in the design process. We suggest that generative agents should never be a substitute for real human input in studies and design processes. Instead, they should be used to prototype ideas in the early stages of design when gathering participants may be challenging or when testing theories that are difficult or risky to test with real human participants. By adhering to these principles, we can ensure that the deployment of generative agents in the wild is ethical and socially responsible.",
+      "translated": "네 번째 위험은 과도한 의존이다. 개발자나 설계자가 생성형 에이전트를 사용하여 설계 과정에서 인간과 시스템 이해관계자의 역할을 대체하게 될 우려가 있다. 생성형 에이전트는 연구와 설계 프로세스에서 실제 인간 입력의 대체제가 되어서는 안 된다. 대신, 참여자 모집이 어렵거나 실제 인간 참여자를 대상으로 테스트하기 어렵거나 위험한 이론을 검증할 때 설계 초기 단계에서 아이디어를 프로토타입화하는 데 활용해야 한다. 이러한 원칙을 준수함으로써, 생성형 에이전트의 실제 배포가 윤리적이고 사회적으로 책임감 있게 이루어질 수 있다."
+    },
+    {
+      "chunk_id": 18,
+      "page": 20,
+      "original": "9 CONCLUSION\nThis paper introduces generative agents, interactive computational agents that simulate human behavior. We describe an architecture for generative agents that provides a mechanism for storing a comprehensive record of an agent's experiences, deepening its understanding of itself and the environment through reflection, and retrieving a compact subset of that information to inform the agent's actions. We then demonstrate the potential of generative agents by manifesting them as non-player characters in a Sims-style game world and simulating their lives within it. Evaluations suggest that our architecture creates believable behavior. Looking ahead, we suggest that generative agents can play roles in many interactive applications, ranging from design tools to social computing systems to immersive environments.",
+      "translated": "9 결론\n본 논문은 인간 행동을 시뮬레이션하는 인터랙티브 계산 에이전트인 생성형 에이전트(generative agent)를 소개한다. 에이전트의 경험에 대한 포괄적인 기록을 저장하고, 반성(reflection)을 통해 자신과 환경에 대한 이해를 심화시키며, 에이전트의 행동에 반영할 해당 정보의 압축된 하위 집합을 검색하는 메커니즘을 제공하는 생성형 에이전트의 아키텍처(architecture)를 설명한다. 그런 다음, 생성형 에이전트를 심즈 스타일 게임 세계의 비플레이어 캐릭터로 구현하고 그 안에서 그들의 삶을 시뮬레이션함으로써 생성형 에이전트의 잠재력을 시연한다. 평가 결과, 우리의 아키텍처가 신뢰할 수 있는(believable) 행동을 만들어냄을 확인하였다. 앞으로, 생성형 에이전트는 설계 도구에서 소셜 컴퓨팅 시스템, 몰입형 환경에 이르기까지 다양한 인터랙티브 애플리케이션에서 역할을 담당할 수 있을 것이다."
+    },
+    {
+      "chunk_id": 19,
+      "page": 20,
+      "original": "ACKNOWLEDGMENTS\nWe thank Lindsay Popowski, Philip Guo, Michael Terry, and the Center for Advanced Study in the Behavioral Sciences (CASBS) community for their insights, discussions, and support. Joon Sung Park was supported by the Microsoft Research PhD Fellowship. We would also like to thank the Stanford Human-Centered AI Institute (HAI), Google Research, the Hasso Plattner Design Thinking Research Program (HPDTRP), the Siegel Family Endowment, and OpenAI for their additional funding support. Lastly, all locations featured in Smallville are inspired by real-world locations that Joon has frequented as an undergraduate and graduate student—he thanks everyone there for feeding and supporting him all these years.",
+      "translated": "감사의 글\nLindsay Popowski, Philip Guo, Michael Terry, 그리고 행동과학 고등연구센터(CASBS, Center for Advanced Study in the Behavioral Sciences) 커뮤니티의 통찰, 토론, 지원에 감사드린다. Joon Sung Park은 Microsoft Research PhD Fellowship의 지원을 받았다. 또한 스탠퍼드 인간 중심 AI 연구소(HAI, Stanford Human-Centered AI Institute), Google Research, Hasso Plattner Design Thinking Research Program(HPDTRP), Siegel Family Endowment, OpenAI의 추가적인 재정 지원에도 감사드린다. 마지막으로, Smallville에 등장하는 모든 장소는 Joon이 학부 및 대학원 시절 자주 방문했던 실제 장소에서 영감을 받은 것으로, 그동안 그를 먹여주고 지원해준 모든 분들께 감사드린다."
+    },
+    {
+      "chunk_id": 20,
+      "page": 20,
+      "original": "REFERENCES\n[1] through [107] — Reference list entries (not translated per translation rules)",
+      "translated": "[참고문헌 목록 — 번역 규칙에 따라 원문 유지]"
+    }
+  ]
+}

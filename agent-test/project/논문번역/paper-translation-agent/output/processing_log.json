@@ -1,0 +1,15 @@
+{
+  "pdf_path": "input/2304.03442v2.pdf",
+  "started_at": "2026-05-21T00:00:00Z",
+  "steps": {
+    "step1": "completed",
+    "step2": "completed",
+    "step3": "completed",
+    "step4a": "completed",
+    "step4b": "completed",
+    "step5": "completed",
+    "step6": "completed",
+    "step7": "skipped"
+  },
+  "completed_sections": []
+}
